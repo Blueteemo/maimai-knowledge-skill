@@ -7,7 +7,7 @@ description: 舞萌DX歌曲知识库查询和分析。使用当用户询问舞�
 
 当前知识库为国服 CN1.56-E：1293 条歌曲记录、1292 个唯一标题、5516 张常规谱面。优先使用 `songs.json` 和 `level_index.json`，同名曲按艺术家区分。
 
-这是一个专门用于查询和分析舞萌DX歌曲数据的skill，集成 [maimai-py](https://github.com/TrueRou/maimai.py) SDK 支持实时查分功能。
+查询和分析舞萌 DX 歌曲数据，也可通过水鱼查分器查询公开 B50。
 
 ## 功能特性
 
@@ -34,10 +34,10 @@ description: 舞萌DX歌曲知识库查询和分析。使用当用户询问舞�
 - 难度分布统计
 - 谱面特征统计
 
-### 5. 玩家查分（基于 maimai-py）
+### 5. 玩家查分（公开 B50）
 - 通过 QQ 号或水鱼用户名查询玩家信息（Rating、昵称、姓名框）
 - 查询玩家 B50 成绩（B35旧曲 + B15新曲），含谱面定数、达成率、DX评分、FC/FS状态
-- 数据源：水鱼查分器（DivingFish），需提供 developer_token
+- 数据源：水鱼查分器公开接口，无需登录或 Token
 
 ### 6. 扩展工具（基于 maimai_utils.py）
 - **歌曲封面获取**：通过歌曲ID获取水鱼封面图（`/covers/{id}.png`），支持原始数字ID自动处理（旧歌补0至5位，10001~11000区间自动减10000）
@@ -92,76 +92,22 @@ description: 舞萌DX歌曲知识库查询和分析。使用当用户询问舞�
 - **水**: 难度较低，容易完成
 - **绝赞段**: 包含绝赞段落（可能影响分数）
 
-## 集成说明
+## 水鱼公开 B50 查询
 
-本 skill 集成了 [maimai-py](https://github.com/TrueRou/maimai.py)（v1.4.2+）用于实时查分。
-
-### 安装依赖
+`scripts/maimai_lookup.py` 使用 Python 3.9+ 和 `requests`，不需要配置 Token。
 
 ```bash
-pip install maimai-py
+python scripts/maimai_lookup.py qq 114514
+python scripts/maimai_lookup.py username example_user
 ```
 
-### 数据源配置
+使用[水鱼公开 B50 接口](https://maimai.diving-fish.com/manual/docs/developer/zh-api-document/)。只显示公开可查的成绩；遇到 403 就告知该账号不允许公开查询，不索要凭据或改查其他来源。按水鱼返回的旧曲 B35、新曲 B15 分组与顺序显示，不按单张谱的 SD/DX 类型重分组。总 Rating 采用接口原值，小计按各榜返回的 Rating 相加。
 
-使用水鱼查分器（DivingFish）作为数据源，需要提供 `developer_token`。
-
-**Developer-Token 将于 2027-01-01 00:00（UTC+8）失效。** 当前查分逻辑暂不迁移，OAuth 方案后续另行处理。静态曲库更新和拟合难度查询无需此 Token。
-
-配置示例：
-
-```python
-from maimai_py import MaimaiClient, PlayerIdentifier, DivingFishProvider
-
-maimai = MaimaiClient()
-divingfish = DivingFishProvider(developer_token="your_token_here")
-```
-
-### 查询方式
-
-支持两种玩家标识查询：
-
-1. **通过 QQ 号**（推荐，群聊场景最便捷）
-   ```python
-   identifier = PlayerIdentifier(qq=114514)
-   ```
-
-2. **通过水鱼用户名**
-   ```python
-   identifier = PlayerIdentifier(username="example_user")
-   ```
-
-### 查询玩家信息
-
-```python
-# 获取玩家概要信息
-player = await maimai.players(identifier, provider=divingfish)
-# player.nickname, player.rating, player.plate, ...
-
-# 获取 B50 成绩
-scores = await maimai.scores(identifier, provider=divingfish)
-# scores.rating, scores.rating_b35, scores.rating_b15
-# scores.scores_b35 (B35列表), scores.scores_b15 (B15列表)
-
-# 每条记录包含: title, level, level_value, achievements,
-#                dx_rating, fc, fs, play_count, type, level_index
-```
-
-### 快速查询脚本
-
-`scripts/maimai_lookup.py` 提供了命令行查询工具：
-
-```bash
-# 通过QQ号查询
-python scripts/maimai_lookup.py YOUR_TOKEN qq 114514
-
-# 通过用户名查询
-python scripts/maimai_lookup.py YOUR_TOKEN username example_user
-```
+旧脚本调用里多出的 Token 参数会被忽略；新的调用不要传 Token。
 
 ## 使用示例
 
-### 玩家查分（基于 maimai-py）
+### 玩家查分（公开 B50）
 用户：查一下我的B50
 助手：根据发送者的QQ号查询水鱼查分器，返回B50成绩（Rating、B35及B15 TOP5）
 
@@ -231,16 +177,16 @@ python scripts/maimai_lookup.py YOUR_TOKEN username example_user
 - `其他游戏.md`: 其他游戏分类
 - `音击-中二节奏.md`: 音击/中二节奏分类
 
-### 3. 使用 maimai-py SDK 进行实时查分
+### 3. 查询公开 B50
 
-本 skill 集成了 maimai-py，支持通过 QQ 号或水鱼用户名查询玩家实时数据。使用方式见上方「集成说明」章节。
+通过 QQ 号或水鱼用户名查询，命令见上方「水鱼公开 B50 查询」。
 
 **典型场景**：
 - 用户直接问"查B50"、"查Rating" → 使用水鱼查分器，通过发送者QQ号查询
 - 用户问"查XXX的B50" → 通过被提及用户的QQ号查询
 - 需要歌曲定数、达成率、FC/FS等详细信息
 
-**注意**：需要配置 DivingFish provider 的 developer_token，且目标用户需在对应查分器平台绑定过数据。
+**注意**：只查询公开 B50，不提供全量或私密成绩。
 
 ### 2. 使用JSON索引文件（推荐，查询效率最高）
 

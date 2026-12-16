@@ -15,7 +15,7 @@
 | `knowledge_base/*.md` | 六个分类的歌曲查询文档 |
 | `scripts/update_knowledge_base.py` | 全量同步、详情补缺、校验与生成的统一入口 |
 | `scripts/generate_kb.py` | 从已提交快照离线重建的兼容入口 |
-| `scripts/maimai_lookup.py` | 现有 Developer-Token 查分工具 |
+| `scripts/maimai_lookup.py` | 水鱼公开 B50 查询，不需要 Token |
 | `scripts/maimai_utils.py` | 封面与拟合难度工具 |
 
 ## 安装与查询
@@ -23,18 +23,18 @@
 ```bash
 git clone https://github.com/Blueteemo/maimai-knowledge-skill.git
 cd maimai-knowledge-skill
-pip install requests maimai-py
+pip install requests
 ```
 
 将仓库放到 AstrBot 的 skills 目录并重新加载；OpenCode 可按其技能目录配置使用。静态歌曲查询不需要 Token，也不需要访问网络。
 
 ```bash
-python scripts/maimai_lookup.py YOUR_TOKEN qq 114514
-python scripts/maimai_lookup.py YOUR_TOKEN username example_user
+python scripts/maimai_lookup.py qq 114514
+python scripts/maimai_lookup.py username example_user
 python scripts/maimai_utils.py --help
 ```
 
-**Developer-Token 将于 2027-01-01 00:00（UTC+8）失效。** 本次保留查分逻辑，只注明失效时间；OAuth 迁移后续另行处理。
+查分使用[水鱼公开 B50 接口](https://maimai.diving-fish.com/manual/docs/developer/zh-api-document/)，不需要登录或 Token。输出总 Rating、B35 / B15 小计和各自前五。只支持允许公开查询的账号，不读取全量或私密成绩。旧版命令若多传一个 Token 参数，脚本会忽略它；更新调用时请移除该参数。
 
 ## 数据与优先级
 
