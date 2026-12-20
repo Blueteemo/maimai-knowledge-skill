@@ -1,6 +1,32 @@
 {
   "1": [
     {
+      "id": 11911,
+      "title": "Overdose",
+      "aliases": [
+        "Overdose",
+        "overdose"
+      ],
+      "artist": "なとり",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "1",
+      "ds": 1.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 84,
+        "hold": 10,
+        "slide": 3,
+        "touch": 4,
+        "break": 2
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11450,
       "title": "YONA YONA DANCE",
       "aliases": [
@@ -395,6 +421,43 @@
       "chart_tags": []
     },
     {
+      "id": 10835,
+      "title": "Believe the Rainbow",
+      "aliases": [
+        "Believe the Rainbow",
+        "believe the rainbow",
+        "🌈",
+        "北面",
+        "别信彩虹",
+        "辉代主题曲",
+        "相信彩虹",
+        "彩虹",
+        "彩虹六号",
+        "相信LGBT",
+        "btr",
+        "彩虹桥",
+        "btr (共11个)"
+      ],
+      "artist": "Shoichiro Hirata feat.Sana",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "2",
+      "ds": 2.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 144,
+        "hold": 11,
+        "slide": 4,
+        "touch": 6,
+        "break": 3
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11506,
       "title": "Blank Paper (Prod. TEMPLIME)",
       "aliases": [
@@ -549,6 +612,32 @@
         "slide": 6,
         "touch": 21,
         "break": 4
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11856,
+      "title": "MIRA",
+      "aliases": [
+        "MIRA",
+        "mira"
+      ],
+      "artist": "Kanaria",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "2",
+      "ds": 2.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 118,
+        "hold": 10,
+        "slide": 4,
+        "touch": 18,
+        "break": 2
       },
       "chart_tags": []
     },
@@ -907,6 +996,31 @@
       "chart_tags": []
     },
     {
+      "id": 11858,
+      "title": "お呪い",
+      "aliases": [
+        "お呪い"
+      ],
+      "artist": "なきそ",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "2",
+      "ds": 2.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 92,
+        "hold": 7,
+        "slide": 6,
+        "touch": 8,
+        "break": 5
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11407,
       "title": "くらべられっ子",
       "aliases": [
@@ -996,6 +1110,32 @@
         "slide": 4,
         "touch": 8,
         "break": 1
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11909,
+      "title": "どんぐりGAME",
+      "aliases": [
+        "どんぐりGAME",
+        "どんぐりgame"
+      ],
+      "artist": "こっちのけんと",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "2",
+      "ds": 2.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 134,
+        "hold": 13,
+        "slide": 4,
+        "touch": 10,
+        "break": 5
       },
       "chart_tags": []
     },
@@ -2236,6 +2376,82 @@
       "chart_tags": []
     },
     {
+      "id": 11865,
+      "title": "少女A",
+      "aliases": [
+        "少女A",
+        "少女a"
+      ],
+      "artist": "椎名もた",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "2",
+      "ds": 2.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 126,
+        "hold": 9,
+        "slide": 4,
+        "touch": 14,
+        "break": 6
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11864,
+      "title": "少女レイ",
+      "aliases": [
+        "少女レイ"
+      ],
+      "artist": "みきとP",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "2",
+      "ds": 2.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 163,
+        "hold": 11,
+        "slide": 4,
+        "touch": 15,
+        "break": 6
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11866,
+      "title": "帝国少女",
+      "aliases": [
+        "帝国少女"
+      ],
+      "artist": "R Sound Design",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "2",
+      "ds": 2.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 114,
+        "hold": 10,
+        "slide": 4,
+        "touch": 9,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11694,
       "title": "強風オールバック",
       "aliases": [
@@ -2487,32 +2703,6 @@
         "slide": 4,
         "touch": 22,
         "break": 1
-      },
-      "chart_tags": []
-    },
-    {
-      "id": 11218,
-      "title": "自傷無色",
-      "aliases": [
-        "自傷無色",
-        "自伤无色"
-      ],
-      "artist": "ササノマリイ / 初音ミク / 25時、ナイトコードで。「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-      "category": "niconico＆VOCALOID™",
-      "version": "舞萌DX 2025",
-      "type": "dx",
-      "difficulty": "basic",
-      "value": "2",
-      "ds": 2.0,
-      "ds_source": "divingfish",
-      "detail_source": "divingfish",
-      "charter": "-",
-      "notes": {
-        "tap": 68,
-        "hold": 4,
-        "slide": 2,
-        "touch": 15,
-        "break": 2
       },
       "chart_tags": []
     },
@@ -2854,6 +3044,32 @@
       "chart_tags": []
     },
     {
+      "id": 1819,
+      "title": "AFTER PANDORA",
+      "aliases": [
+        "AFTER PANDORA",
+        "after pandora",
+        "后潘"
+      ],
+      "artist": "削除",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "standard",
+      "difficulty": "basic",
+      "value": "3",
+      "ds": 3.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 165,
+        "hold": 6,
+        "slide": 8,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11265,
       "title": "Alice in 冷凍庫",
       "aliases": [
@@ -3032,6 +3248,32 @@
         "tap": 123,
         "hold": 11,
         "slide": 5,
+        "touch": 10,
+        "break": 7
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11912,
+      "title": "Bring it on",
+      "aliases": [
+        "Bring it on",
+        "bring it on"
+      ],
+      "artist": "ROF-MAO",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "3",
+      "ds": 3.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 141,
+        "hold": 10,
+        "slide": 6,
         "touch": 10,
         "break": 7
       },
@@ -3312,6 +3554,32 @@
         "slide": 4,
         "touch": 8,
         "break": 8
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11917,
+      "title": "Eureka",
+      "aliases": [
+        "Eureka",
+        "eureka"
+      ],
+      "artist": "sasakure.UK × ArmyTom (w/z Bitplane)",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "3",
+      "ds": 3.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 172,
+        "hold": 10,
+        "slide": 5,
+        "touch": 6,
+        "break": 4
       },
       "chart_tags": []
     },
@@ -3658,6 +3926,32 @@
       "chart_tags": []
     },
     {
+      "id": 11875,
+      "title": "Leave All Behind",
+      "aliases": [
+        "Leave All Behind",
+        "leave all behind"
+      ],
+      "artist": "rider",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "3",
+      "ds": 3.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 127,
+        "hold": 11,
+        "slide": 4,
+        "touch": 13,
+        "break": 5
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11565,
       "title": "Let you DIVE!",
       "aliases": [
@@ -3815,6 +4109,32 @@
       "chart_tags": []
     },
     {
+      "id": 11826,
+      "title": "Lover's Trick",
+      "aliases": [
+        "Lover's Trick",
+        "lover's trick"
+      ],
+      "artist": "litmus*",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "3",
+      "ds": 3.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 138,
+        "hold": 12,
+        "slide": 6,
+        "touch": 13,
+        "break": 2
+      },
+      "chart_tags": []
+    },
+    {
       "id": 10316,
       "title": "M.S.S.Planet",
       "aliases": [
@@ -3927,6 +4247,32 @@
         "slide": 6,
         "touch": 13,
         "break": 8
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11874,
+      "title": "NO ONE YES MAN",
+      "aliases": [
+        "NO ONE YES MAN",
+        "no one yes man"
+      ],
+      "artist": "MYUKKE.",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "3",
+      "ds": 3.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 150,
+        "hold": 11,
+        "slide": 8,
+        "touch": 6,
+        "break": 5
       },
       "chart_tags": []
     },
@@ -7242,6 +7588,40 @@
       "chart_tags": []
     },
     {
+      "id": 10199,
+      "title": "チルノのパーフェクトさんすう教室",
+      "aliases": [
+        "チルノのパーフェクトさんすう教室",
+        "琪露诺的完美算术教室",
+        "琪露诺的完美算数教室",
+        "数学课堂",
+        "⑨",
+        "算数教室",
+        "琪露诺",
+        "⑨章算数",
+        "baka",
+        "算术教室"
+      ],
+      "artist": "ARM＋夕野ヨシミ(IOSYS)feat. miko",
+      "category": "东方Project",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "3",
+      "ds": 3.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 147,
+        "hold": 9,
+        "slide": 4,
+        "touch": 6,
+        "break": 2
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11325,
       "title": "テレキャスタービーボーイ",
       "aliases": [
@@ -7764,7 +8144,7 @@
       ],
       "artist": "Shoichiro Hirata feat.Sana",
       "category": "舞萌",
-      "version": "舞萌DX 2025",
+      "version": "舞萌DX 2026",
       "type": "dx",
       "difficulty": "basic",
       "value": "3",
@@ -8634,7 +9014,8 @@
       "id": 11863,
       "title": "三日月ステップ 2023",
       "aliases": [
-        "三日月ステップ 2023"
+        "三日月ステップ 2023",
+        "三日月"
       ],
       "artist": "r-906",
       "category": "niconico＆VOCALOID™",
@@ -9431,6 +9812,31 @@
       "chart_tags": []
     },
     {
+      "id": 11907,
+      "title": "彩りキャンバス",
+      "aliases": [
+        "彩りキャンバス"
+      ],
+      "artist": "SUGAR RUSH「ブルーアーカイブ -Blue Archive-」",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "3",
+      "ds": 3.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 88,
+        "hold": 13,
+        "slide": 2,
+        "touch": 6,
+        "break": 3
+      },
+      "chart_tags": []
+    },
+    {
       "id": 10128,
       "title": "御旗のもとに",
       "aliases": [
@@ -9731,6 +10137,31 @@
       "chart_tags": []
     },
     {
+      "id": 11908,
+      "title": "死ぬな！",
+      "aliases": [
+        "死ぬな！"
+      ],
+      "artist": "こっちのけんと",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "3",
+      "ds": 3.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 141,
+        "hold": 19,
+        "slide": 4,
+        "touch": 19,
+        "break": 6
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11484,
       "title": "残響散歌",
       "aliases": [
@@ -9961,6 +10392,31 @@
         "slide": 4,
         "touch": 7,
         "break": 4
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11857,
+      "title": "空回りライブラリ",
+      "aliases": [
+        "空回りライブラリ"
+      ],
+      "artist": "雪乃イト",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "3",
+      "ds": 3.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 152,
+        "hold": 9,
+        "slide": 4,
+        "touch": 9,
+        "break": 6
       },
       "chart_tags": []
     },
@@ -11086,7 +11542,7 @@
       ],
       "artist": "Shoichiro Hirata feat.Sana",
       "category": "舞萌",
-      "version": "FiNALE",
+      "version": "舞萌DX 2026",
       "type": "standard",
       "difficulty": "basic",
       "value": "4",
@@ -11279,6 +11735,32 @@
         "hold": 15,
         "slide": 9,
         "break": 9
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11880,
+      "title": "CiRCLE CAMPAiGN",
+      "aliases": [
+        "CiRCLE CAMPAiGN",
+        "circle campaign"
+      ],
+      "artist": "サツキ feat.天音かなた",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "4",
+      "ds": 4.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 223,
+        "hold": 9,
+        "slide": 8,
+        "touch": 6,
+        "break": 8
       },
       "chart_tags": []
     },
@@ -13847,6 +14329,32 @@
       "chart_tags": []
     },
     {
+      "id": 11877,
+      "title": "Luminescence",
+      "aliases": [
+        "Luminescence",
+        "luminescence"
+      ],
+      "artist": "米虾Fomiki & 初云CLoudie",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "4",
+      "ds": 4.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 203,
+        "hold": 22,
+        "slide": 4,
+        "touch": 7,
+        "break": 5
+      },
+      "chart_tags": []
+    },
+    {
       "id": 316,
       "title": "M.S.S.Planet",
       "aliases": [
@@ -14938,6 +15446,32 @@
         "slide": 10,
         "touch": 24,
         "break": 6
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11821,
+      "title": "Ref:rain (for 7th Heaven)",
+      "aliases": [
+        "Ref:rain (for 7th Heaven)",
+        "ref:rain (for 7th heaven)"
+      ],
+      "artist": "カモメサノエレクトリックオーケストラ include Limonène",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "4",
+      "ds": 4.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 279,
+        "hold": 28,
+        "slide": 14,
+        "touch": 32,
+        "break": 3
       },
       "chart_tags": []
     },
@@ -16210,6 +16744,32 @@
       "chart_tags": []
     },
     {
+      "id": 11906,
+      "title": "Unwelcome School",
+      "aliases": [
+        "Unwelcome School",
+        "unwelcome school"
+      ],
+      "artist": "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "4",
+      "ds": 4.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 172,
+        "hold": 9,
+        "slide": 4,
+        "touch": 10,
+        "break": 9
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11334,
       "title": "Upshift",
       "aliases": [
@@ -17342,6 +17902,31 @@
         "slide": 4,
         "touch": 6,
         "break": 39
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11859,
+      "title": "ありきたりな恋の歌",
+      "aliases": [
+        "ありきたりな恋の歌"
+      ],
+      "artist": "GYARI",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "4",
+      "ds": 4.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 208,
+        "hold": 8,
+        "slide": 4,
+        "touch": 18,
+        "break": 6
       },
       "chart_tags": []
     },
@@ -19190,6 +19775,31 @@
       "chart_tags": []
     },
     {
+      "id": 11899,
+      "title": "イーヴィルガール",
+      "aliases": [
+        "イーヴィルガール"
+      ],
+      "artist": "Fushi feat.吉乃",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "4",
+      "ds": 4.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 196,
+        "hold": 15,
+        "slide": 4,
+        "touch": 6,
+        "break": 6
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11807,
       "title": "ウタヒメナイトストーム",
       "aliases": [
@@ -20038,6 +20648,31 @@
       "chart_tags": []
     },
     {
+      "id": 11951,
+      "title": "サイエンス",
+      "aliases": [
+        "サイエンス"
+      ],
+      "artist": "MIMI",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "4",
+      "ds": 4.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 162,
+        "hold": 13,
+        "slide": 8,
+        "touch": 8,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11710,
       "title": "サイバーサンダーサイダー",
       "aliases": [
@@ -20675,7 +21310,7 @@
       ],
       "artist": "ARM＋夕野ヨシミ(IOSYS)feat. miko",
       "category": "东方Project",
-      "version": "GreeN",
+      "version": "舞萌DX 2027",
       "type": "standard",
       "difficulty": "basic",
       "value": "4",
@@ -21852,6 +22487,34 @@
       "chart_tags": []
     },
     {
+      "id": 1736,
+      "title": "プリズム△▽リズム",
+      "aliases": [
+        "プリズム△▽リズム",
+        "棱镜节奏",
+        "prism rhythm",
+        "棱镜旋律",
+        "镜代主题歌"
+      ],
+      "artist": "Shoichiro Hirata feat.Sana",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "standard",
+      "difficulty": "basic",
+      "value": "4",
+      "ds": 4.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 187,
+        "hold": 18,
+        "slide": 7,
+        "break": 1
+      },
+      "chart_tags": []
+    },
+    {
       "id": 514,
       "title": "ヘルシーエンド",
       "aliases": [
@@ -22564,6 +23227,36 @@
       "chart_tags": []
     },
     {
+      "id": 10187,
+      "title": "ローリンガール",
+      "aliases": [
+        "ローリンガール",
+        "roiling giri",
+        "rolling girl",
+        "翻滚少女",
+        "头皮屑",
+        "滚女"
+      ],
+      "artist": "wowaka",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "4",
+      "ds": 4.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 176,
+        "hold": 9,
+        "slide": 4,
+        "touch": 6,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
       "id": 187,
       "title": "ローリンガール",
       "aliases": [
@@ -22576,7 +23269,7 @@
       ],
       "artist": "wowaka",
       "category": "niconico＆VOCALOID™",
-      "version": "GreeN",
+      "version": "舞萌DX 2026",
       "type": "standard",
       "difficulty": "basic",
       "value": "4",
@@ -22902,34 +23595,9 @@
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
-        "tap": 142,
-        "hold": 9,
+        "tap": 143,
+        "hold": 8,
         "slide": 5,
-        "break": 6
-      },
-      "chart_tags": []
-    },
-    {
-      "id": 11197,
-      "title": "劣等上等",
-      "aliases": [
-        "劣等上等"
-      ],
-      "artist": "Giga / 鏡音リン・レン / Vivid BAD SQUAD「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-      "category": "niconico＆VOCALOID™",
-      "version": "舞萌DX 2025",
-      "type": "dx",
-      "difficulty": "basic",
-      "value": "4",
-      "ds": 4.0,
-      "ds_source": "divingfish",
-      "detail_source": "divingfish",
-      "charter": "-",
-      "notes": {
-        "tap": 78,
-        "hold": 9,
-        "slide": 4,
-        "touch": 4,
         "break": 6
       },
       "chart_tags": []
@@ -24168,6 +24836,31 @@
         "slide": 6,
         "touch": 8,
         "break": 5
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11916,
+      "title": "有頂天ドリーマーズ",
+      "aliases": [
+        "有頂天ドリーマーズ"
+      ],
+      "artist": "森羅万象",
+      "category": "东方Project",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "4",
+      "ds": 4.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 135,
+        "hold": 13,
+        "slide": 4,
+        "touch": 7,
+        "break": 4
       },
       "chart_tags": []
     },
@@ -26232,6 +26925,36 @@
       "chart_tags": []
     },
     {
+      "id": 11810,
+      "title": "ATLAS RUSH",
+      "aliases": [
+        "ATLAS RUSH",
+        "atlas rush",
+        "rice",
+        "🍚",
+        "米饭",
+        "饭是起源"
+      ],
+      "artist": "kanone",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "5",
+      "ds": 5.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 193,
+        "hold": 13,
+        "slide": 6,
+        "touch": 14,
+        "break": 10
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11516,
       "title": "Aegleseeker",
       "aliases": [
@@ -26389,7 +27112,8 @@
       "title": "Amereistr",
       "aliases": [
         "Amereistr",
-        "amereistr"
+        "amereistr",
+        "美国人"
       ],
       "artist": "rN",
       "category": "舞萌",
@@ -30096,6 +30820,32 @@
       "chart_tags": []
     },
     {
+      "id": 11881,
+      "title": "Magical Paradox",
+      "aliases": [
+        "Magical Paradox",
+        "magical paradox"
+      ],
+      "artist": "Mr.Asyu",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "5",
+      "ds": 5.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 227,
+        "hold": 30,
+        "slide": 4,
+        "touch": 15,
+        "break": 3
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11722,
       "title": "Make Up Your World feat. キョンシーのCiちゃん & らっぷびと",
       "aliases": [
@@ -31243,8 +31993,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "5",
-      "ds": null,
-      "ds_source": null,
+      "ds": 5.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -33764,9 +34514,9 @@
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
-        "tap": 222,
-        "hold": 2,
-        "slide": 4,
+        "tap": 218,
+        "hold": 8,
+        "slide": 2,
         "break": 2
       },
       "chart_tags": []
@@ -34817,8 +35567,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "5",
-      "ds": null,
-      "ds_source": null,
+      "ds": 5.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -35203,7 +35953,8 @@
         "ピポピポ -people people- feat. ななひら",
         "people",
         "peoplepeople",
-        "人人"
+        "人人",
+        "破琵琶"
       ],
       "artist": "Neko Hacker",
       "category": "其他游戏",
@@ -37215,8 +37966,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "5",
-      "ds": null,
-      "ds_source": null,
+      "ds": 5.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -37672,32 +38423,6 @@
         "slide": 9,
         "touch": 14,
         "break": 4
-      },
-      "chart_tags": []
-    },
-    {
-      "id": 11218,
-      "title": "自傷無色",
-      "aliases": [
-        "自傷無色",
-        "自伤无色"
-      ],
-      "artist": "ササノマリイ / 初音ミク / 25時、ナイトコードで。「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-      "category": "niconico＆VOCALOID™",
-      "version": "舞萌DX 2025",
-      "type": "dx",
-      "difficulty": "advanced",
-      "value": "5",
-      "ds": null,
-      "ds_source": null,
-      "detail_source": "divingfish",
-      "charter": "-",
-      "notes": {
-        "tap": 140,
-        "hold": 10,
-        "slide": 9,
-        "touch": 13,
-        "break": 5
       },
       "chart_tags": []
     },
@@ -38242,6 +38967,33 @@
         "hold": 10,
         "slide": 10,
         "break": 11
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 12025,
+      "title": "魔法仕掛けのファンタジア",
+      "aliases": [
+        "魔法仕掛けのファンタジア",
+        "干脆面",
+        "魔法士"
+      ],
+      "artist": "igel",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "5",
+      "ds": 5.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 164,
+        "hold": 15,
+        "slide": 8,
+        "touch": 15,
+        "break": 4
       },
       "chart_tags": []
     },
@@ -38955,8 +39707,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -39114,6 +39866,43 @@
       "chart_tags": []
     },
     {
+      "id": 10835,
+      "title": "Believe the Rainbow",
+      "aliases": [
+        "Believe the Rainbow",
+        "believe the rainbow",
+        "🌈",
+        "北面",
+        "别信彩虹",
+        "辉代主题曲",
+        "相信彩虹",
+        "彩虹",
+        "彩虹六号",
+        "相信LGBT",
+        "btr",
+        "彩虹桥",
+        "btr (共11个)"
+      ],
+      "artist": "Shoichiro Hirata feat.Sana",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 198,
+        "hold": 17,
+        "slide": 9,
+        "touch": 26,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
       "id": 142,
       "title": "Black Out",
       "aliases": [
@@ -39231,6 +40020,32 @@
         "slide": 4,
         "touch": 13,
         "break": 8
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11912,
+      "title": "Bring it on",
+      "aliases": [
+        "Bring it on",
+        "bring it on"
+      ],
+      "artist": "ROF-MAO",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 233,
+        "hold": 10,
+        "slide": 10,
+        "touch": 28,
+        "break": 6
       },
       "chart_tags": []
     },
@@ -39573,8 +40388,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -39854,6 +40669,32 @@
       "chart_tags": []
     },
     {
+      "id": 11900,
+      "title": "Dazzle hop",
+      "aliases": [
+        "Dazzle hop",
+        "dazzle hop"
+      ],
+      "artist": "Sampling Masters MEGA",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "6",
+      "ds": 6.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 229,
+        "hold": 5,
+        "slide": 11,
+        "touch": 14,
+        "break": 14
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11205,
       "title": "Dive into The Sky ～initialized～",
       "aliases": [
@@ -39933,8 +40774,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.7,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -40882,8 +41723,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -41002,8 +41843,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -41272,8 +42113,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -41305,8 +42146,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -41529,6 +42370,32 @@
       "chart_tags": []
     },
     {
+      "id": 11875,
+      "title": "Leave All Behind",
+      "aliases": [
+        "Leave All Behind",
+        "leave all behind"
+      ],
+      "artist": "rider",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 214,
+        "hold": 15,
+        "slide": 8,
+        "touch": 28,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11364,
       "title": "Lia=Fail",
       "aliases": [
@@ -41692,8 +42559,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -41719,8 +42586,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -41864,6 +42731,32 @@
         "hold": 15,
         "slide": 8,
         "break": 4
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11856,
+      "title": "MIRA",
+      "aliases": [
+        "MIRA",
+        "mira"
+      ],
+      "artist": "Kanaria",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 248,
+        "hold": 12,
+        "slide": 8,
+        "touch": 11,
+        "break": 3
       },
       "chart_tags": []
     },
@@ -42359,8 +43252,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -42513,8 +43406,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.7,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -42596,6 +43489,32 @@
         "hold": 45,
         "slide": 4,
         "break": 10
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11911,
+      "title": "Overdose",
+      "aliases": [
+        "Overdose",
+        "overdose"
+      ],
+      "artist": "なとり",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 181,
+        "hold": 8,
+        "slide": 4,
+        "touch": 11,
+        "break": 5
       },
       "chart_tags": []
     },
@@ -42704,8 +43623,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -42733,8 +43652,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -43156,6 +44075,32 @@
       "chart_tags": []
     },
     {
+      "id": 11876,
+      "title": "Retribution ～ Cycle of Redemption ～",
+      "aliases": [
+        "Retribution ～ Cycle of Redemption ～",
+        "retribution ～ cycle of redemption ～"
+      ],
+      "artist": "Ardolf vs. Daily天利 (原曲： nm-y & Kry.exe)",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "6",
+      "ds": 6.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 336,
+        "hold": 6,
+        "slide": 8,
+        "touch": 17,
+        "break": 5
+      },
+      "chart_tags": []
+    },
+    {
       "id": 464,
       "title": "Revive The Rave",
       "aliases": [
@@ -43402,8 +44347,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -44124,8 +45069,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.9,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -44309,8 +45254,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -44338,8 +45283,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -44927,8 +45872,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -45254,8 +46199,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.9,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -45757,8 +46702,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -45815,7 +46760,8 @@
         "solidworks",
         "s∅lips",
         "唯我论",
-        "solidworks (共12个)"
+        "solidworks (共12个)",
+        "一百块钱"
       ],
       "artist": "rintaro soma",
       "category": "舞萌",
@@ -45865,8 +46811,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -46040,7 +46986,8 @@
         "åntinomiε",
         "太空熊2",
         "二律背反",
-        "太空熊二"
+        "太空熊二",
+        "二驴背饭"
       ],
       "artist": "ああ…翡翠茶漬け…",
       "category": "舞萌",
@@ -46188,8 +47135,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -46451,8 +47398,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -46549,6 +47496,31 @@
         "slide": 12,
         "touch": 14,
         "break": 14
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11858,
+      "title": "お呪い",
+      "aliases": [
+        "お呪い"
+      ],
+      "artist": "なきそ",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 205,
+        "hold": 8,
+        "slide": 6,
+        "touch": 6,
+        "break": 3
       },
       "chart_tags": []
     },
@@ -46688,8 +47660,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -47017,6 +47989,32 @@
       "chart_tags": []
     },
     {
+      "id": 11909,
+      "title": "どんぐりGAME",
+      "aliases": [
+        "どんぐりGAME",
+        "どんぐりgame"
+      ],
+      "artist": "こっちのけんと",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 207,
+        "hold": 19,
+        "slide": 7,
+        "touch": 28,
+        "break": 14
+      },
+      "chart_tags": []
+    },
+    {
       "id": 637,
       "title": "ないせんのうた",
       "aliases": [
@@ -47034,8 +48032,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -47090,8 +48088,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -47338,8 +48336,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -47618,8 +48616,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.7,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -47672,8 +48670,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -47790,8 +48788,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -48405,8 +49403,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -48694,8 +49692,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -49271,6 +50269,40 @@
       "chart_tags": []
     },
     {
+      "id": 10199,
+      "title": "チルノのパーフェクトさんすう教室",
+      "aliases": [
+        "チルノのパーフェクトさんすう教室",
+        "琪露诺的完美算术教室",
+        "琪露诺的完美算数教室",
+        "数学课堂",
+        "⑨",
+        "算数教室",
+        "琪露诺",
+        "⑨章算数",
+        "baka",
+        "算术教室"
+      ],
+      "artist": "ARM＋夕野ヨシミ(IOSYS)feat. miko",
+      "category": "东方Project",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 262,
+        "hold": 12,
+        "slide": 4,
+        "touch": 11,
+        "break": 6
+      },
+      "chart_tags": []
+    },
+    {
       "id": 199,
       "title": "チルノのパーフェクトさんすう教室",
       "aliases": [
@@ -49287,7 +50319,7 @@
       ],
       "artist": "ARM＋夕野ヨシミ(IOSYS)feat. miko",
       "category": "东方Project",
-      "version": "GreeN",
+      "version": "舞萌DX 2027",
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
@@ -49380,8 +50412,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -49405,8 +50437,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -49532,8 +50564,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.7,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -49602,6 +50634,31 @@
         "hold": 14,
         "slide": 8,
         "touch": 14,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11918,
+      "title": "ニルヴの心臓",
+      "aliases": [
+        "ニルヴの心臓"
+      ],
+      "artist": "TJ.hangneil + Atomic Sphere feat.Annabel",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "6",
+      "ds": 6.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 278,
+        "hold": 8,
+        "slide": 12,
+        "touch": 9,
         "break": 4
       },
       "chart_tags": []
@@ -50044,8 +51101,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.9,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -50070,8 +51127,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -50127,8 +51184,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -50152,7 +51209,7 @@
       ],
       "artist": "Shoichiro Hirata feat.Sana",
       "category": "舞萌",
-      "version": "舞萌DX 2025",
+      "version": "舞萌DX 2026",
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
@@ -50166,6 +51223,34 @@
         "slide": 12,
         "touch": 18,
         "break": 2
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 1736,
+      "title": "プリズム△▽リズム",
+      "aliases": [
+        "プリズム△▽リズム",
+        "棱镜节奏",
+        "prism rhythm",
+        "棱镜旋律",
+        "镜代主题歌"
+      ],
+      "artist": "Shoichiro Hirata feat.Sana",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "standard",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 249,
+        "hold": 16,
+        "slide": 15,
+        "break": 4
       },
       "chart_tags": []
     },
@@ -50629,8 +51714,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.7,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -50845,8 +51930,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -50907,8 +51992,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -51034,8 +52119,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -51063,8 +52148,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -51089,7 +52174,7 @@
       ],
       "artist": "wowaka",
       "category": "niconico＆VOCALOID™",
-      "version": "GreeN",
+      "version": "舞萌DX 2026",
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
@@ -51276,8 +52361,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -51346,8 +52431,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -51376,8 +52461,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -51547,8 +52632,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -51674,9 +52759,9 @@
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
-        "tap": 248,
-        "hold": 5,
-        "slide": 19,
+        "tap": 242,
+        "hold": 14,
+        "slide": 16,
         "break": 4
       },
       "chart_tags": []
@@ -51703,31 +52788,6 @@
         "slide": 8,
         "touch": 66,
         "break": 16
-      },
-      "chart_tags": []
-    },
-    {
-      "id": 11197,
-      "title": "劣等上等",
-      "aliases": [
-        "劣等上等"
-      ],
-      "artist": "Giga / 鏡音リン・レン / Vivid BAD SQUAD「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-      "category": "niconico＆VOCALOID™",
-      "version": "舞萌DX 2025",
-      "type": "dx",
-      "difficulty": "advanced",
-      "value": "6",
-      "ds": 6.5,
-      "ds_source": "divingfish",
-      "detail_source": "divingfish",
-      "charter": "-",
-      "notes": {
-        "tap": 134,
-        "hold": 10,
-        "slide": 8,
-        "touch": 33,
-        "break": 4
       },
       "chart_tags": []
     },
@@ -52215,8 +53275,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.7,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -52399,6 +53459,82 @@
       "chart_tags": []
     },
     {
+      "id": 11865,
+      "title": "少女A",
+      "aliases": [
+        "少女A",
+        "少女a"
+      ],
+      "artist": "椎名もた",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 238,
+        "hold": 12,
+        "slide": 12,
+        "touch": 14,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11864,
+      "title": "少女レイ",
+      "aliases": [
+        "少女レイ"
+      ],
+      "artist": "みきとP",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 296,
+        "hold": 12,
+        "slide": 7,
+        "touch": 27,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11866,
+      "title": "帝国少女",
+      "aliases": [
+        "帝国少女"
+      ],
+      "artist": "R Sound Design",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 195,
+        "hold": 15,
+        "slide": 8,
+        "touch": 27,
+        "break": 6
+      },
+      "chart_tags": []
+    },
+    {
       "id": 582,
       "title": "幽闇に目醒めしは",
       "aliases": [
@@ -52417,8 +53553,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -52550,6 +53686,31 @@
       "chart_tags": []
     },
     {
+      "id": 11907,
+      "title": "彩りキャンバス",
+      "aliases": [
+        "彩りキャンバス"
+      ],
+      "artist": "SUGAR RUSH「ブルーアーカイブ -Blue Archive-」",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 169,
+        "hold": 16,
+        "slide": 8,
+        "touch": 11,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
       "id": 313,
       "title": "待チ人ハ来ズ。",
       "aliases": [
@@ -52595,8 +53756,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -52745,8 +53906,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.7,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -52800,8 +53961,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.7,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -52836,8 +53997,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -53122,8 +54283,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -53395,6 +54556,32 @@
       "chart_tags": []
     },
     {
+      "id": 11882,
+      "title": "殿ッ！？ご乱心！？",
+      "aliases": [
+        "殿ッ！？ご乱心！？",
+        "乱心"
+      ],
+      "artist": "Shu feat. 天羽しろっぷ",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "6",
+      "ds": 6.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 258,
+        "hold": 14,
+        "slide": 6,
+        "touch": 13,
+        "break": 12
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11262,
       "title": "永遠にゲームで対戦したいキリタン",
       "aliases": [
@@ -53535,8 +54722,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -54172,6 +55359,31 @@
       "chart_tags": []
     },
     {
+      "id": 11857,
+      "title": "空回りライブラリ",
+      "aliases": [
+        "空回りライブラリ"
+      ],
+      "artist": "雪乃イト",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "6",
+      "ds": 6.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 267,
+        "hold": 16,
+        "slide": 4,
+        "touch": 11,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
       "id": 830,
       "title": "立ち入り禁止",
       "aliases": [
@@ -54438,8 +55650,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -55122,8 +56334,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.7,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -55229,8 +56441,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -55441,8 +56653,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -55559,8 +56771,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "6",
-      "ds": null,
-      "ds_source": null,
+      "ds": 6.8,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -57905,6 +59117,32 @@
       "chart_tags": []
     },
     {
+      "id": 11826,
+      "title": "Lover's Trick",
+      "aliases": [
+        "Lover's Trick",
+        "lover's trick"
+      ],
+      "artist": "litmus*",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7",
+      "ds": 7.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 212,
+        "hold": 16,
+        "slide": 5,
+        "touch": 21,
+        "break": 7
+      },
+      "chart_tags": []
+    },
+    {
       "id": 10316,
       "title": "M.S.S.Planet",
       "aliases": [
@@ -59589,6 +60827,32 @@
       "chart_tags": []
     },
     {
+      "id": 11906,
+      "title": "Unwelcome School",
+      "aliases": [
+        "Unwelcome School",
+        "unwelcome school"
+      ],
+      "artist": "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7",
+      "ds": 7.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 258,
+        "hold": 12,
+        "slide": 6,
+        "touch": 28,
+        "break": 7
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11099,
       "title": "Ututu",
       "aliases": [
@@ -60505,6 +61769,31 @@
         "hold": 69,
         "slide": 19,
         "break": 32
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11859,
+      "title": "ありきたりな恋の歌",
+      "aliases": [
+        "ありきたりな恋の歌"
+      ],
+      "artist": "GYARI",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7",
+      "ds": 7.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 343,
+        "hold": 19,
+        "slide": 9,
+        "touch": 12,
+        "break": 4
       },
       "chart_tags": []
     },
@@ -62072,9 +63361,9 @@
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
-        "tap": 314,
+        "tap": 318,
         "hold": 6,
-        "slide": 12,
+        "slide": 8,
         "break": 2
       },
       "chart_tags": []
@@ -66285,6 +67574,31 @@
       "chart_tags": []
     },
     {
+      "id": 11916,
+      "title": "有頂天ドリーマーズ",
+      "aliases": [
+        "有頂天ドリーマーズ"
+      ],
+      "artist": "森羅万象",
+      "category": "东方Project",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7",
+      "ds": 7.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 262,
+        "hold": 14,
+        "slide": 7,
+        "touch": 13,
+        "break": 6
+      },
+      "chart_tags": []
+    },
+    {
       "id": 520,
       "title": "木彫り鯰と右肩ゾンビ",
       "aliases": [
@@ -66348,6 +67662,31 @@
         "hold": 15,
         "slide": 17,
         "break": 6
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11908,
+      "title": "死ぬな！",
+      "aliases": [
+        "死ぬな！"
+      ],
+      "artist": "こっちのけんと",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7",
+      "ds": 7.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 296,
+        "hold": 11,
+        "slide": 7,
+        "touch": 13,
+        "break": 4
       },
       "chart_tags": []
     },
@@ -67264,6 +68603,32 @@
       "chart_tags": []
     },
     {
+      "id": 1819,
+      "title": "AFTER PANDORA",
+      "aliases": [
+        "AFTER PANDORA",
+        "after pandora",
+        "后潘"
+      ],
+      "artist": "削除",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "standard",
+      "difficulty": "advanced",
+      "value": "7+",
+      "ds": 7.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 275,
+        "hold": 11,
+        "slide": 6,
+        "break": 6
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11290,
       "title": "ALiVE",
       "aliases": [
@@ -67290,6 +68655,36 @@
         "slide": 14,
         "touch": 16,
         "break": 10
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11810,
+      "title": "ATLAS RUSH",
+      "aliases": [
+        "ATLAS RUSH",
+        "atlas rush",
+        "rice",
+        "🍚",
+        "米饭",
+        "饭是起源"
+      ],
+      "artist": "kanone",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7+",
+      "ds": 7.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 304,
+        "hold": 23,
+        "slide": 7,
+        "touch": 21,
+        "break": 13
       },
       "chart_tags": []
     },
@@ -67714,7 +69109,7 @@
       ],
       "artist": "Shoichiro Hirata feat.Sana",
       "category": "舞萌",
-      "version": "FiNALE",
+      "version": "舞萌DX 2026",
       "type": "standard",
       "difficulty": "advanced",
       "value": "7+",
@@ -67914,6 +69309,32 @@
         "slide": 9,
         "touch": 29,
         "break": 6
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11880,
+      "title": "CiRCLE CAMPAiGN",
+      "aliases": [
+        "CiRCLE CAMPAiGN",
+        "circle campaign"
+      ],
+      "artist": "サツキ feat.天音かなた",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7+",
+      "ds": 7.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 337,
+        "hold": 18,
+        "slide": 15,
+        "touch": 28,
+        "break": 7
       },
       "chart_tags": []
     },
@@ -68491,6 +69912,32 @@
         "slide": 20,
         "touch": 12,
         "break": 14
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11917,
+      "title": "Eureka",
+      "aliases": [
+        "Eureka",
+        "eureka"
+      ],
+      "artist": "sasakure.UK × ArmyTom (w/z Bitplane)",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7+",
+      "ds": 7.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 262,
+        "hold": 28,
+        "slide": 8,
+        "touch": 24,
+        "break": 6
       },
       "chart_tags": []
     },
@@ -69609,6 +71056,32 @@
       "chart_tags": []
     },
     {
+      "id": 11877,
+      "title": "Luminescence",
+      "aliases": [
+        "Luminescence",
+        "luminescence"
+      ],
+      "artist": "米虾Fomiki & 初云CLoudie",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7+",
+      "ds": 7.6,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 316,
+        "hold": 20,
+        "slide": 16,
+        "touch": 26,
+        "break": 2
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11676,
       "title": "Lunatic Vibes",
       "aliases": [
@@ -70017,6 +71490,32 @@
         "slide": 13,
         "touch": 25,
         "break": 24
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11874,
+      "title": "NO ONE YES MAN",
+      "aliases": [
+        "NO ONE YES MAN",
+        "no one yes man"
+      ],
+      "artist": "MYUKKE.",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7+",
+      "ds": 7.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 260,
+        "hold": 14,
+        "slide": 7,
+        "touch": 28,
+        "break": 1
       },
       "chart_tags": []
     },
@@ -71370,6 +72869,61 @@
       "chart_tags": []
     },
     {
+      "id": 11818,
+      "title": "World's end BLACKBOX",
+      "aliases": [
+        "World's end BLACKBOX",
+        "world's end blackbox",
+        "黑盒",
+        "世终黑盒"
+      ],
+      "artist": "打打だいず",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "7+",
+      "ds": 7.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 340,
+        "hold": 27,
+        "slide": 8,
+        "touch": 25,
+        "break": 6
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11820,
+      "title": "Xaleid◆scopiX",
+      "aliases": [
+        "Xaleid◆scopiX",
+        "xaleid◆scopix",
+        "xx"
+      ],
+      "artist": "xi",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "basic",
+      "value": "7+",
+      "ds": 7.9,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 517,
+        "hold": 26,
+        "slide": 12,
+        "touch": 36,
+        "break": 9
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11552,
       "title": "Y.Y.Y.計画!!!!",
       "aliases": [
@@ -71842,8 +73396,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "7+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 7.6,
+      "ds_source": "fallback",
       "detail_source": "fallback",
       "charter": "-",
       "notes": {
@@ -72399,6 +73953,31 @@
       "chart_tags": []
     },
     {
+      "id": 11899,
+      "title": "イーヴィルガール",
+      "aliases": [
+        "イーヴィルガール"
+      ],
+      "artist": "Fushi feat.吉乃",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7+",
+      "ds": 7.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 345,
+        "hold": 18,
+        "slide": 8,
+        "touch": 28,
+        "break": 5
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11447,
       "title": "エゴロック",
       "aliases": [
@@ -72673,6 +74252,31 @@
         "hold": 53,
         "slide": 26,
         "break": 8
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11951,
+      "title": "サイエンス",
+      "aliases": [
+        "サイエンス"
+      ],
+      "artist": "MIMI",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7+",
+      "ds": 7.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 356,
+        "hold": 12,
+        "slide": 6,
+        "touch": 26,
+        "break": 4
       },
       "chart_tags": []
     },
@@ -74112,6 +75716,36 @@
       "chart_tags": []
     },
     {
+      "id": 10187,
+      "title": "ローリンガール",
+      "aliases": [
+        "ローリンガール",
+        "roiling giri",
+        "rolling girl",
+        "翻滚少女",
+        "头皮屑",
+        "滚女"
+      ],
+      "artist": "wowaka",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "7+",
+      "ds": 7.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 274,
+        "hold": 12,
+        "slide": 6,
+        "touch": 26,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11166,
       "title": "ワンダーシャッフェンの法則",
       "aliases": [
@@ -74184,7 +75818,8 @@
       "id": 11863,
       "title": "三日月ステップ 2023",
       "aliases": [
-        "三日月ステップ 2023"
+        "三日月ステップ 2023",
+        "三日月"
       ],
       "artist": "r-906",
       "category": "niconico＆VOCALOID™",
@@ -75181,8 +76816,8 @@
       "type": "dx",
       "difficulty": "advanced",
       "value": "7+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 7.6,
+      "ds_source": "fallback",
       "detail_source": "fallback",
       "charter": "-",
       "notes": {
@@ -75994,8 +77629,8 @@
       "type": "standard",
       "difficulty": "advanced",
       "value": "8",
-      "ds": 8.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "-",
       "notes": {
@@ -76177,7 +77812,8 @@
       "title": "Amereistr",
       "aliases": [
         "Amereistr",
-        "amereistr"
+        "amereistr",
+        "美国人"
       ],
       "artist": "rN",
       "category": "舞萌",
@@ -79129,6 +80765,32 @@
       "chart_tags": []
     },
     {
+      "id": 11881,
+      "title": "Magical Paradox",
+      "aliases": [
+        "Magical Paradox",
+        "magical paradox"
+      ],
+      "artist": "Mr.Asyu",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "8",
+      "ds": 8.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 319,
+        "hold": 16,
+        "slide": 13,
+        "touch": 46,
+        "break": 6
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11687,
       "title": "MarbleBlue.",
       "aliases": [
@@ -79758,6 +81420,32 @@
       "chart_tags": []
     },
     {
+      "id": 11821,
+      "title": "Ref:rain (for 7th Heaven)",
+      "aliases": [
+        "Ref:rain (for 7th Heaven)",
+        "ref:rain (for 7th heaven)"
+      ],
+      "artist": "カモメサノエレクトリックオーケストラ include Limonène",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "8",
+      "ds": 8.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 523,
+        "hold": 20,
+        "slide": 19,
+        "touch": 31,
+        "break": 28
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11165,
       "title": "Regulus",
       "aliases": [
@@ -79799,6 +81487,32 @@
         "slide": 37,
         "touch": 17,
         "break": 12
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11876,
+      "title": "Retribution ～ Cycle of Redemption ～",
+      "aliases": [
+        "Retribution ～ Cycle of Redemption ～",
+        "retribution ～ cycle of redemption ～"
+      ],
+      "artist": "Ardolf vs. Daily天利 (原曲： nm-y & Kry.exe)",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "8",
+      "ds": 8.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 341,
+        "hold": 28,
+        "slide": 6,
+        "touch": 49,
+        "break": 5
       },
       "chart_tags": []
     },
@@ -81397,7 +83111,8 @@
         "solidworks",
         "s∅lips",
         "唯我论",
-        "solidworks (共12个)"
+        "solidworks (共12个)",
+        "一百块钱"
       ],
       "artist": "rintaro soma",
       "category": "舞萌",
@@ -82210,6 +83925,31 @@
       "chart_tags": []
     },
     {
+      "id": 11918,
+      "title": "ニルヴの心臓",
+      "aliases": [
+        "ニルヴの心臓"
+      ],
+      "artist": "TJ.hangneil + Atomic Sphere feat.Annabel",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "8",
+      "ds": 8.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 340,
+        "hold": 15,
+        "slide": 8,
+        "touch": 28,
+        "break": 3
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11113,
       "title": "ハム太郎とっとこうた",
       "aliases": [
@@ -82475,7 +84215,8 @@
         "ピポピポ -people people- feat. ななひら",
         "people",
         "peoplepeople",
-        "人人"
+        "人人",
+        "破琵琶"
       ],
       "artist": "Neko Hacker",
       "category": "其他游戏",
@@ -83375,6 +85116,32 @@
       "chart_tags": []
     },
     {
+      "id": 11882,
+      "title": "殿ッ！？ご乱心！？",
+      "aliases": [
+        "殿ッ！？ご乱心！？",
+        "乱心"
+      ],
+      "artist": "Shu feat. 天羽しろっぷ",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "8",
+      "ds": 8.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 264,
+        "hold": 25,
+        "slide": 12,
+        "touch": 30,
+        "break": 14
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11103,
       "title": "渦状銀河のシンフォニエッタ",
       "aliases": [
@@ -84180,6 +85947,33 @@
         "slide": 10,
         "touch": 40,
         "break": 6
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 12025,
+      "title": "魔法仕掛けのファンタジア",
+      "aliases": [
+        "魔法仕掛けのファンタジア",
+        "干脆面",
+        "魔法士"
+      ],
+      "artist": "igel",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "8",
+      "ds": 8.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 248,
+        "hold": 8,
+        "slide": 18,
+        "touch": 15,
+        "break": 2
       },
       "chart_tags": []
     },
@@ -86111,8 +87905,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "8+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 8.6,
+      "ds_source": "fallback",
       "detail_source": "fallback",
       "charter": "隅田川星人",
       "notes": {
@@ -86290,8 +88084,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "8+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 8.6,
+      "ds_source": "fallback",
       "detail_source": "fallback",
       "charter": "はっぴー",
       "notes": {
@@ -87427,7 +89221,7 @@
       ],
       "artist": "wowaka",
       "category": "niconico＆VOCALOID™",
-      "version": "GreeN",
+      "version": "舞萌DX 2026",
       "type": "standard",
       "difficulty": "expert",
       "value": "8+",
@@ -87610,8 +89404,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "8+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 8.6,
+      "ds_source": "fallback",
       "detail_source": "fallback",
       "charter": "はっぴー",
       "notes": {
@@ -88799,7 +90593,7 @@
       ],
       "artist": "Shoichiro Hirata feat.Sana",
       "category": "舞萌",
-      "version": "FiNALE",
+      "version": "舞萌DX 2026",
       "type": "standard",
       "difficulty": "expert",
       "value": "9",
@@ -88904,6 +90698,32 @@
         "slide": 29,
         "touch": 42,
         "break": 7
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11900,
+      "title": "Dazzle hop",
+      "aliases": [
+        "Dazzle hop",
+        "dazzle hop"
+      ],
+      "artist": "Sampling Masters MEGA",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "9",
+      "ds": 9.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 389,
+        "hold": 12,
+        "slide": 19,
+        "touch": 24,
+        "break": 6
       },
       "chart_tags": []
     },
@@ -89427,6 +91247,32 @@
         "slide": 50,
         "touch": 14,
         "break": 21
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11856,
+      "title": "MIRA",
+      "aliases": [
+        "MIRA",
+        "mira"
+      ],
+      "artist": "Kanaria",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "9",
+      "ds": 9.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "カマボコ君",
+      "notes": {
+        "tap": 236,
+        "hold": 43,
+        "slide": 39,
+        "touch": 8,
+        "break": 8
       },
       "chart_tags": []
     },
@@ -90468,7 +92314,8 @@
         "åntinomiε",
         "太空熊2",
         "二律背反",
-        "太空熊二"
+        "太空熊二",
+        "二驴背饭"
       ],
       "artist": "ああ…翡翠茶漬け…",
       "category": "舞萌",
@@ -91494,7 +93341,7 @@
       ],
       "artist": "ARM＋夕野ヨシミ(IOSYS)feat. miko",
       "category": "东方Project",
-      "version": "GreeN",
+      "version": "舞萌DX 2027",
       "type": "standard",
       "difficulty": "expert",
       "value": "9",
@@ -91850,6 +93697,34 @@
       "chart_tags": []
     },
     {
+      "id": 1736,
+      "title": "プリズム△▽リズム",
+      "aliases": [
+        "プリズム△▽リズム",
+        "棱镜节奏",
+        "prism rhythm",
+        "棱镜旋律",
+        "镜代主题歌"
+      ],
+      "artist": "Shoichiro Hirata feat.Sana",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "standard",
+      "difficulty": "expert",
+      "value": "9",
+      "ds": 9.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 349,
+        "hold": 30,
+        "slide": 30,
+        "break": 10
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11194,
       "title": "ベノム",
       "aliases": [
@@ -92189,8 +94064,8 @@
       "type": "standard",
       "difficulty": "expert",
       "value": "9",
-      "ds": 9.0,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "はっぴー",
       "notes": {
@@ -92396,6 +94271,31 @@
         "hold": 54,
         "slide": 38,
         "break": 20
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11866,
+      "title": "帝国少女",
+      "aliases": [
+        "帝国少女"
+      ],
+      "artist": "R Sound Design",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "9",
+      "ds": 9.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 283,
+        "hold": 63,
+        "slide": 26,
+        "touch": 14,
+        "break": 3
       },
       "chart_tags": []
     },
@@ -93034,32 +94934,6 @@
       "chart_tags": []
     },
     {
-      "id": 11218,
-      "title": "自傷無色",
-      "aliases": [
-        "自傷無色",
-        "自伤无色"
-      ],
-      "artist": "ササノマリイ / 初音ミク / 25時、ナイトコードで。「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-      "category": "niconico＆VOCALOID™",
-      "version": "舞萌DX 2025",
-      "type": "dx",
-      "difficulty": "expert",
-      "value": "9",
-      "ds": 9.0,
-      "ds_source": "divingfish",
-      "detail_source": "divingfish",
-      "charter": "Jack",
-      "notes": {
-        "tap": 101,
-        "hold": 58,
-        "slide": 18,
-        "touch": 30,
-        "break": 3
-      },
-      "chart_tags": []
-    },
-    {
       "id": 10535,
       "title": "色は匂へど散りぬるを",
       "aliases": [
@@ -93621,6 +95495,43 @@
         "hold": 68,
         "slide": 68,
         "break": 14
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 10835,
+      "title": "Believe the Rainbow",
+      "aliases": [
+        "Believe the Rainbow",
+        "believe the rainbow",
+        "🌈",
+        "北面",
+        "别信彩虹",
+        "辉代主题曲",
+        "相信彩虹",
+        "彩虹",
+        "彩虹六号",
+        "相信LGBT",
+        "btr",
+        "彩虹桥",
+        "btr (共11个)"
+      ],
+      "artist": "Shoichiro Hirata feat.Sana",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "9+",
+      "ds": 9.9,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Jack",
+      "notes": {
+        "tap": 214,
+        "hold": 48,
+        "slide": 39,
+        "touch": 64,
+        "break": 21
       },
       "chart_tags": []
     },
@@ -94711,6 +96622,32 @@
       "chart_tags": []
     },
     {
+      "id": 11911,
+      "title": "Overdose",
+      "aliases": [
+        "Overdose",
+        "overdose"
+      ],
+      "artist": "なとり",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "9+",
+      "ds": 9.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel",
+      "notes": {
+        "tap": 214,
+        "hold": 12,
+        "slide": 32,
+        "touch": 12,
+        "break": 14
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11878,
       "title": "Pixel Galaxy",
       "aliases": [
@@ -95536,8 +97473,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "9+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 9.6,
+      "ds_source": "fallback",
       "detail_source": "fallback",
       "charter": "隅田川星人",
       "notes": {
@@ -97188,6 +99125,40 @@
       "chart_tags": []
     },
     {
+      "id": 10199,
+      "title": "チルノのパーフェクトさんすう教室",
+      "aliases": [
+        "チルノのパーフェクトさんすう教室",
+        "琪露诺的完美算术教室",
+        "琪露诺的完美算数教室",
+        "数学课堂",
+        "⑨",
+        "算数教室",
+        "琪露诺",
+        "⑨章算数",
+        "baka",
+        "算术教室"
+      ],
+      "artist": "ARM＋夕野ヨシミ(IOSYS)feat. miko",
+      "category": "东方Project",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "9+",
+      "ds": 9.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 186,
+        "hold": 122,
+        "slide": 19,
+        "touch": 26,
+        "break": 9
+      },
+      "chart_tags": []
+    },
+    {
       "id": 665,
       "title": "チルノのパーフェクトさんすう教室　⑨周年バージョン",
       "aliases": [
@@ -98587,6 +100558,57 @@
       "chart_tags": []
     },
     {
+      "id": 11865,
+      "title": "少女A",
+      "aliases": [
+        "少女A",
+        "少女a"
+      ],
+      "artist": "椎名もた",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "9+",
+      "ds": 9.9,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "アマリリス",
+      "notes": {
+        "tap": 287,
+        "hold": 120,
+        "slide": 39,
+        "touch": 8,
+        "break": 12
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11864,
+      "title": "少女レイ",
+      "aliases": [
+        "少女レイ"
+      ],
+      "artist": "みきとP",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "9+",
+      "ds": 9.9,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "鳩ホルダー",
+      "notes": {
+        "tap": 324,
+        "hold": 33,
+        "slide": 62,
+        "touch": 13,
+        "break": 11
+      },
+      "chart_tags": []
+    },
+    {
       "id": 427,
       "title": "少女幻葬戦慄曲 ～ Necro Fantasia",
       "aliases": [
@@ -99137,6 +101159,31 @@
       "chart_tags": []
     },
     {
+      "id": 11908,
+      "title": "死ぬな！",
+      "aliases": [
+        "死ぬな！"
+      ],
+      "artist": "こっちのけんと",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "9+",
+      "ds": 9.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel",
+      "notes": {
+        "tap": 269,
+        "hold": 48,
+        "slide": 43,
+        "touch": 0,
+        "break": 15
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11484,
       "title": "残響散歌",
       "aliases": [
@@ -99461,6 +101508,31 @@
         "hold": 21,
         "slide": 22,
         "break": 34
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11857,
+      "title": "空回りライブラリ",
+      "aliases": [
+        "空回りライブラリ"
+      ],
+      "artist": "雪乃イト",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "9+",
+      "ds": 9.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel",
+      "notes": {
+        "tap": 297,
+        "hold": 32,
+        "slide": 37,
+        "touch": 13,
+        "break": 39
       },
       "chart_tags": []
     },
@@ -99871,7 +101943,7 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "9+",
-      "ds": 9.8,
+      "ds": 9.9,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "はっぴー",
@@ -100173,6 +102245,32 @@
         "hold": 48,
         "slide": 27,
         "break": 62
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11912,
+      "title": "Bring it on",
+      "aliases": [
+        "Bring it on",
+        "bring it on"
+      ],
+      "artist": "ROF-MAO",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "10",
+      "ds": 10.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "ロシェ@ペンギン",
+      "notes": {
+        "tap": 281,
+        "hold": 31,
+        "slide": 40,
+        "touch": 29,
+        "break": 56
       },
       "chart_tags": []
     },
@@ -102199,6 +104297,34 @@
       "chart_tags": []
     },
     {
+      "id": 11818,
+      "title": "World's end BLACKBOX",
+      "aliases": [
+        "World's end BLACKBOX",
+        "world's end blackbox",
+        "黑盒",
+        "世终黑盒"
+      ],
+      "artist": "打打だいず",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "10",
+      "ds": 10.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 576,
+        "hold": 20,
+        "slide": 14,
+        "touch": 22,
+        "break": 8
+      },
+      "chart_tags": []
+    },
+    {
       "id": 144,
       "title": "air's gravity",
       "aliases": [
@@ -102527,6 +104653,31 @@
       ]
     },
     {
+      "id": 11859,
+      "title": "ありきたりな恋の歌",
+      "aliases": [
+        "ありきたりな恋の歌"
+      ],
+      "artist": "GYARI",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "10",
+      "ds": 10.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 411,
+        "hold": 89,
+        "slide": 25,
+        "touch": 28,
+        "break": 24
+      },
+      "chart_tags": []
+    },
+    {
       "id": 561,
       "title": "いっしそう電☆舞舞神拳！",
       "aliases": [
@@ -102570,7 +104721,7 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "10",
-      "ds": 10.5,
+      "ds": 10.4,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太",
@@ -102609,6 +104760,31 @@
         "hold": 83,
         "slide": 63,
         "break": 19
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11858,
+      "title": "お呪い",
+      "aliases": [
+        "お呪い"
+      ],
+      "artist": "なきそ",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "10",
+      "ds": 10.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "きょむりん",
+      "notes": {
+        "tap": 210,
+        "hold": 78,
+        "slide": 10,
+        "touch": 18,
+        "break": 21
       },
       "chart_tags": []
     },
@@ -102939,6 +105115,32 @@
         "slide": 44,
         "touch": 61,
         "break": 10
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11909,
+      "title": "どんぐりGAME",
+      "aliases": [
+        "どんぐりGAME",
+        "どんぐりgame"
+      ],
+      "artist": "こっちのけんと",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "10",
+      "ds": 10.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 237,
+        "hold": 91,
+        "slide": 33,
+        "touch": 39,
+        "break": 20
       },
       "chart_tags": []
     },
@@ -103417,8 +105619,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "10",
-      "ds": 10.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "華火職人",
       "notes": {
@@ -103924,6 +106126,31 @@
         "hold": 61,
         "slide": 40,
         "break": 8
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11951,
+      "title": "サイエンス",
+      "aliases": [
+        "サイエンス"
+      ],
+      "artist": "MIMI",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "10",
+      "ds": 10.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 359,
+        "hold": 72,
+        "slide": 47,
+        "touch": 42,
+        "break": 12
       },
       "chart_tags": []
     },
@@ -104853,8 +107080,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "10",
-      "ds": 10.0,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Luxizhel",
       "notes": {
@@ -105102,7 +107329,7 @@
       ],
       "artist": "Shoichiro Hirata feat.Sana",
       "category": "舞萌",
-      "version": "舞萌DX 2025",
+      "version": "舞萌DX 2026",
       "type": "dx",
       "difficulty": "expert",
       "value": "10",
@@ -105736,7 +107963,8 @@
       "id": 11863,
       "title": "三日月ステップ 2023",
       "aliases": [
-        "三日月ステップ 2023"
+        "三日月ステップ 2023",
+        "三日月"
       ],
       "artist": "r-906",
       "category": "niconico＆VOCALOID™",
@@ -105928,31 +108156,6 @@
         "tap": 179,
         "hold": 58,
         "slide": 21,
-        "break": 14
-      },
-      "chart_tags": []
-    },
-    {
-      "id": 11197,
-      "title": "劣等上等",
-      "aliases": [
-        "劣等上等"
-      ],
-      "artist": "Giga / 鏡音リン・レン / Vivid BAD SQUAD「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-      "category": "niconico＆VOCALOID™",
-      "version": "舞萌DX 2025",
-      "type": "dx",
-      "difficulty": "expert",
-      "value": "10",
-      "ds": 10.0,
-      "ds_source": "divingfish",
-      "detail_source": "divingfish",
-      "charter": "華火職人",
-      "notes": {
-        "tap": 222,
-        "hold": 28,
-        "slide": 37,
-        "touch": 68,
         "break": 14
       },
       "chart_tags": []
@@ -106205,6 +108408,31 @@
         "hold": 36,
         "slide": 23,
         "break": 36
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11907,
+      "title": "彩りキャンバス",
+      "aliases": [
+        "彩りキャンバス"
+      ],
+      "artist": "SUGAR RUSH「ブルーアーカイブ -Blue Archive-」",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "10",
+      "ds": 10.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 235,
+        "hold": 28,
+        "slide": 30,
+        "touch": 20,
+        "break": 15
       },
       "chart_tags": []
     },
@@ -108829,6 +111057,32 @@
       "chart_tags": []
     },
     {
+      "id": 11826,
+      "title": "Lover's Trick",
+      "aliases": [
+        "Lover's Trick",
+        "lover's trick"
+      ],
+      "artist": "litmus*",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "10+",
+      "ds": 10.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "鳩ホルダー",
+      "notes": {
+        "tap": 245,
+        "hold": 82,
+        "slide": 46,
+        "touch": 35,
+        "break": 34
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11474,
       "title": "MAGNETAR GIRL",
       "aliases": [
@@ -110053,6 +112307,32 @@
         "hold": 67,
         "slide": 57,
         "break": 22
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11906,
+      "title": "Unwelcome School",
+      "aliases": [
+        "Unwelcome School",
+        "unwelcome school"
+      ],
+      "artist": "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "10+",
+      "ds": 10.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel",
+      "notes": {
+        "tap": 326,
+        "hold": 76,
+        "slide": 48,
+        "touch": 16,
+        "break": 13
       },
       "chart_tags": []
     },
@@ -111986,8 +114266,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "10+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 10.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太",
       "notes": {
@@ -112416,6 +114696,36 @@
         "slide": 35,
         "touch": 22,
         "break": 50
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 10187,
+      "title": "ローリンガール",
+      "aliases": [
+        "ローリンガール",
+        "roiling giri",
+        "rolling girl",
+        "翻滚少女",
+        "头皮屑",
+        "滚女"
+      ],
+      "artist": "wowaka",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "10+",
+      "ds": 10.9,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 388,
+        "hold": 65,
+        "slide": 44,
+        "touch": 0,
+        "break": 23
       },
       "chart_tags": []
     },
@@ -113190,6 +115500,31 @@
       "chart_tags": []
     },
     {
+      "id": 11916,
+      "title": "有頂天ドリーマーズ",
+      "aliases": [
+        "有頂天ドリーマーズ"
+      ],
+      "artist": "森羅万象",
+      "category": "东方Project",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "10+",
+      "ds": 10.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel",
+      "notes": {
+        "tap": 330,
+        "hold": 56,
+        "slide": 21,
+        "touch": 17,
+        "break": 22
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11740,
       "title": "果ての空、僕らが見た光。",
       "aliases": [
@@ -113262,8 +115597,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "10+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 10.6,
+      "ds_source": "fallback",
       "detail_source": "fallback",
       "charter": "翠楼屋",
       "notes": {
@@ -114257,6 +116592,32 @@
       ]
     },
     {
+      "id": 11880,
+      "title": "CiRCLE CAMPAiGN",
+      "aliases": [
+        "CiRCLE CAMPAiGN",
+        "circle campaign"
+      ],
+      "artist": "サツキ feat.天音かなた",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "11",
+      "ds": 11.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 418,
+        "hold": 65,
+        "slide": 54,
+        "touch": 19,
+        "break": 63
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11674,
       "title": "Cider P@rty",
       "aliases": [
@@ -115184,6 +117545,32 @@
       "chart_tags": []
     },
     {
+      "id": 11875,
+      "title": "Leave All Behind",
+      "aliases": [
+        "Leave All Behind",
+        "leave all behind"
+      ],
+      "artist": "rider",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "11",
+      "ds": 11.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "鳩ホルダー",
+      "notes": {
+        "tap": 285,
+        "hold": 46,
+        "slide": 38,
+        "touch": 26,
+        "break": 38
+      },
+      "chart_tags": []
+    },
+    {
       "id": 131,
       "title": "Link",
       "aliases": [
@@ -115324,6 +117711,32 @@
         "hold": 38,
         "slide": 21,
         "break": 15
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11877,
+      "title": "Luminescence",
+      "aliases": [
+        "Luminescence",
+        "luminescence"
+      ],
+      "artist": "米虾Fomiki & 初云CLoudie",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "11",
+      "ds": 11.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 332,
+        "hold": 78,
+        "slide": 61,
+        "touch": 46,
+        "break": 61
       },
       "chart_tags": []
     },
@@ -116372,8 +118785,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "11",
-      "ds": 11.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "シチミヘルツ",
       "notes": {
@@ -116856,6 +119269,33 @@
       ]
     },
     {
+      "id": 11820,
+      "title": "Xaleid◆scopiX",
+      "aliases": [
+        "Xaleid◆scopiX",
+        "xaleid◆scopix",
+        "xx"
+      ],
+      "artist": "xi",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "advanced",
+      "value": "11",
+      "ds": 11.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "-",
+      "notes": {
+        "tap": 865,
+        "hold": 51,
+        "slide": 20,
+        "touch": 60,
+        "break": 4
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11738,
       "title": "YKWTD",
       "aliases": [
@@ -117321,8 +119761,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "11",
-      "ds": 11.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "翠楼屋",
       "notes": {
@@ -117788,6 +120228,31 @@
         "hold": 15,
         "slide": 156,
         "break": 11
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11899,
+      "title": "イーヴィルガール",
+      "aliases": [
+        "イーヴィルガール"
+      ],
+      "artist": "Fushi feat.吉乃",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "11",
+      "ds": 11.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "ロシェ@ペンギン",
+      "notes": {
+        "tap": 438,
+        "hold": 99,
+        "slide": 62,
+        "touch": 18,
+        "break": 25
       },
       "chart_tags": []
     },
@@ -118465,7 +120930,8 @@
         "ピポピポ -people people- feat. ななひら",
         "people",
         "peoplepeople",
-        "人人"
+        "人人",
+        "破琵琶"
       ],
       "artist": "Neko Hacker",
       "category": "其他游戏",
@@ -121061,6 +123527,32 @@
       "chart_tags": []
     },
     {
+      "id": 11917,
+      "title": "Eureka",
+      "aliases": [
+        "Eureka",
+        "eureka"
+      ],
+      "artist": "sasakure.UK × ArmyTom (w/z Bitplane)",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "11+",
+      "ds": 11.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 294,
+        "hold": 88,
+        "slide": 46,
+        "touch": 23,
+        "break": 24
+      },
+      "chart_tags": []
+    },
+    {
       "id": 772,
       "title": "FREEDOM DiVE (tpz Overcute Remix)",
       "aliases": [
@@ -122033,6 +124525,32 @@
         "散打",
         "键盘谱"
       ]
+    },
+    {
+      "id": 11881,
+      "title": "Magical Paradox",
+      "aliases": [
+        "Magical Paradox",
+        "magical paradox"
+      ],
+      "artist": "Mr.Asyu",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "11+",
+      "ds": 11.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Jack",
+      "notes": {
+        "tap": 365,
+        "hold": 84,
+        "slide": 68,
+        "touch": 47,
+        "break": 22
+      },
+      "chart_tags": []
     },
     {
       "id": 10625,
@@ -123338,8 +125856,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "11+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 11.6,
+      "ds_source": "fallback",
       "detail_source": "fallback",
       "charter": "翠楼屋",
       "notes": {
@@ -123371,8 +125889,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "11+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 11.6,
+      "ds_source": "fallback",
       "detail_source": "fallback",
       "charter": "緑風 犬三郎",
       "notes": {
@@ -123599,8 +126117,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "11+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 11.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "緑風 犬三郎",
       "notes": {
@@ -125842,8 +128360,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "11+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 11.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "緑風 犬三郎",
       "notes": {
@@ -125974,8 +128492,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -125984,6 +128502,32 @@
         "slide": 66,
         "touch": 56,
         "break": 7
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 1819,
+      "title": "AFTER PANDORA",
+      "aliases": [
+        "AFTER PANDORA",
+        "after pandora",
+        "后潘"
+      ],
+      "artist": "削除",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "standard",
+      "difficulty": "expert",
+      "value": "12",
+      "ds": 12.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Jack",
+      "notes": {
+        "tap": 255,
+        "hold": 44,
+        "slide": 29,
+        "break": 5
       },
       "chart_tags": []
     },
@@ -126200,7 +128744,8 @@
       "title": "Amereistr",
       "aliases": [
         "Amereistr",
-        "amereistr"
+        "amereistr",
+        "美国人"
       ],
       "artist": "rN",
       "category": "舞萌",
@@ -126385,8 +128930,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "某S氏",
       "notes": {
@@ -126693,8 +129238,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -127014,8 +129559,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -127240,8 +129785,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "翠楼屋",
       "notes": {
@@ -127467,8 +130012,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "はっぴー",
       "notes": {
@@ -128034,8 +130579,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "ニャイン",
       "notes": {
@@ -128376,8 +130921,8 @@
       "type": "standard",
       "difficulty": "remaster",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "rioN",
       "notes": {
@@ -128438,8 +130983,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "mai-Star",
       "notes": {
@@ -128737,6 +131282,32 @@
       "chart_tags": []
     },
     {
+      "id": 11874,
+      "title": "NO ONE YES MAN",
+      "aliases": [
+        "NO ONE YES MAN",
+        "no one yes man"
+      ],
+      "artist": "MYUKKE.",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "12",
+      "ds": 12.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Jack",
+      "notes": {
+        "tap": 365,
+        "hold": 45,
+        "slide": 60,
+        "touch": 11,
+        "break": 40
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11142,
       "title": "NULCTRL",
       "aliases": [
@@ -128766,8 +131337,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -128793,8 +131364,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "ニャイン",
       "notes": {
@@ -129153,6 +131724,32 @@
       "chart_tags": []
     },
     {
+      "id": 11821,
+      "title": "Ref:rain (for 7th Heaven)",
+      "aliases": [
+        "Ref:rain (for 7th Heaven)",
+        "ref:rain (for 7th heaven)"
+      ],
+      "artist": "カモメサノエレクトリックオーケストラ include Limonène",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "12",
+      "ds": 12.5,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "きょむりん ＆ Luxizhel",
+      "notes": {
+        "tap": 762,
+        "hold": 58,
+        "slide": 69,
+        "touch": 96,
+        "break": 56
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11165,
       "title": "Regulus",
       "aliases": [
@@ -129255,8 +131852,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "ニャイン",
       "notes": {
@@ -129868,8 +132465,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "小鳥遊さん",
       "notes": {
@@ -129979,8 +132576,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "サファ太",
       "notes": {
@@ -130322,8 +132919,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "シチミヘルツ",
       "notes": {
@@ -130332,6 +132929,32 @@
         "slide": 93,
         "touch": 14,
         "break": 31
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11906,
+      "title": "Unwelcome School",
+      "aliases": [
+        "Unwelcome School",
+        "unwelcome school"
+      ],
+      "artist": "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "12",
+      "ds": 12.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "緑風 犬三郎",
+      "notes": {
+        "tap": 566,
+        "hold": 29,
+        "slide": 95,
+        "touch": 33,
+        "break": 22
       },
       "chart_tags": []
     },
@@ -130384,8 +133007,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "みそかつ侍",
       "notes": {
@@ -130752,8 +133375,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "某S氏",
       "notes": {
@@ -131347,8 +133970,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "mai-Star",
       "notes": {
@@ -131591,8 +134214,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.5,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -132403,8 +135026,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "ニャイン",
       "notes": {
@@ -132557,8 +135180,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "華火職人",
       "notes": {
@@ -132804,7 +135427,7 @@
       ],
       "artist": "ARM＋夕野ヨシミ(IOSYS)feat. miko",
       "category": "东方Project",
-      "version": "GreeN",
+      "version": "舞萌DX 2027",
       "type": "standard",
       "difficulty": "master",
       "value": "12",
@@ -133423,8 +136046,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "はっぴー",
       "notes": {
@@ -133804,8 +136427,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "サファ太",
       "notes": {
@@ -134334,8 +136957,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "mai-Star",
       "notes": {
@@ -134373,8 +136996,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12",
-      "ds": 12.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "サファ太",
       "notes": {
@@ -135295,6 +137918,33 @@
         "break": 3
       },
       "chart_tags": []
+    },
+    {
+      "id": 12025,
+      "title": "魔法仕掛けのファンタジア",
+      "aliases": [
+        "魔法仕掛けのファンタジア",
+        "干脆面",
+        "魔法士"
+      ],
+      "artist": "igel",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "12",
+      "ds": 12.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "アマリリス",
+      "notes": {
+        "tap": 477,
+        "hold": 50,
+        "slide": 50,
+        "touch": 4,
+        "break": 36
+      },
+      "chart_tags": []
     }
   ],
   "12+": [
@@ -135506,6 +138156,36 @@
         "水",
         "底力谱"
       ]
+    },
+    {
+      "id": 11810,
+      "title": "ATLAS RUSH",
+      "aliases": [
+        "ATLAS RUSH",
+        "atlas rush",
+        "rice",
+        "🍚",
+        "米饭",
+        "饭是起源"
+      ],
+      "artist": "kanone",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "12+",
+      "ds": 12.6,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 403,
+        "hold": 61,
+        "slide": 48,
+        "touch": 21,
+        "break": 59
+      },
+      "chart_tags": []
     },
     {
       "id": 139,
@@ -135923,7 +138603,7 @@
       ],
       "artist": "Shoichiro Hirata feat.Sana",
       "category": "舞萌",
-      "version": "FiNALE",
+      "version": "舞萌DX 2026",
       "type": "standard",
       "difficulty": "master",
       "value": "12+",
@@ -136329,6 +139009,32 @@
         "hold": 23,
         "slide": 58,
         "break": 27
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11900,
+      "title": "Dazzle hop",
+      "aliases": [
+        "Dazzle hop",
+        "dazzle hop"
+      ],
+      "artist": "Sampling Masters MEGA",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "12+",
+      "ds": 12.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 470,
+        "hold": 98,
+        "slide": 79,
+        "touch": 12,
+        "break": 75
       },
       "chart_tags": []
     },
@@ -137588,8 +140294,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 12.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太",
       "notes": {
@@ -137879,6 +140585,32 @@
         "slide": 82,
         "touch": 26,
         "break": 77
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11856,
+      "title": "MIRA",
+      "aliases": [
+        "MIRA",
+        "mira"
+      ],
+      "artist": "Kanaria",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "12+",
+      "ds": 12.9,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 311,
+        "hold": 40,
+        "slide": 49,
+        "touch": 87,
+        "break": 53
       },
       "chart_tags": []
     },
@@ -139221,8 +141953,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "12+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 12.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -140408,7 +143140,8 @@
         "åntinomiε",
         "太空熊2",
         "二律背反",
-        "太空熊二"
+        "太空熊二",
+        "二驴背饭"
       ],
       "artist": "ああ…翡翠茶漬け…",
       "category": "舞萌",
@@ -140893,8 +143626,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 12.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "メロンポップ",
       "notes": {
@@ -140927,8 +143660,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 12.6,
+      "ds_source": "fallback",
       "detail_source": "fallback",
       "charter": "サファ太",
       "notes": {
@@ -142379,8 +145112,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 12.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太",
       "notes": {
@@ -143179,6 +145912,31 @@
         "诈称谱",
         "底力谱"
       ]
+    },
+    {
+      "id": 11918,
+      "title": "ニルヴの心臓",
+      "aliases": [
+        "ニルヴの心臓"
+      ],
+      "artist": "TJ.hangneil + Atomic Sphere feat.Annabel",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "12+",
+      "ds": 12.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel",
+      "notes": {
+        "tap": 506,
+        "hold": 97,
+        "slide": 18,
+        "touch": 43,
+        "break": 9
+      },
+      "chart_tags": []
     },
     {
       "id": 789,
@@ -144168,7 +146926,7 @@
       ],
       "artist": "wowaka",
       "category": "niconico＆VOCALOID™",
-      "version": "GreeN",
+      "version": "舞萌DX 2026",
       "type": "standard",
       "difficulty": "master",
       "value": "12+",
@@ -145042,6 +147800,31 @@
       ]
     },
     {
+      "id": 11864,
+      "title": "少女レイ",
+      "aliases": [
+        "少女レイ"
+      ],
+      "artist": "みきとP",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "12+",
+      "ds": 12.9,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel",
+      "notes": {
+        "tap": 417,
+        "hold": 47,
+        "slide": 104,
+        "touch": 23,
+        "break": 31
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11154,
       "title": "居並ぶ穀物と溜息まじりの運送屋",
       "aliases": [
@@ -145264,8 +148047,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "12+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 12.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "鳩ホルぴー",
       "notes": {
@@ -145851,6 +148634,32 @@
       "chart_tags": []
     },
     {
+      "id": 11882,
+      "title": "殿ッ！？ご乱心！？",
+      "aliases": [
+        "殿ッ！？ご乱心！？",
+        "乱心"
+      ],
+      "artist": "Shu feat. 天羽しろっぷ",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "12+",
+      "ds": 12.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 434,
+        "hold": 62,
+        "slide": 53,
+        "touch": 15,
+        "break": 69
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11262,
       "title": "永遠にゲームで対戦したいキリタン",
       "aliases": [
@@ -146416,6 +149225,31 @@
       ]
     },
     {
+      "id": 11857,
+      "title": "空回りライブラリ",
+      "aliases": [
+        "空回りライブラリ"
+      ],
+      "artist": "雪乃イト",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "12+",
+      "ds": 12.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 484,
+        "hold": 55,
+        "slide": 87,
+        "touch": 17,
+        "break": 24
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11441,
       "title": "終焉逃避行",
       "aliases": [
@@ -146662,34 +149496,6 @@
         "跳拍",
         "反手",
         "大位移"
-      ]
-    },
-    {
-      "id": 11218,
-      "title": "自傷無色",
-      "aliases": [
-        "自傷無色",
-        "自伤无色"
-      ],
-      "artist": "ササノマリイ / 初音ミク / 25時、ナイトコードで。「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-      "category": "niconico＆VOCALOID™",
-      "version": "舞萌DX 2025",
-      "type": "dx",
-      "difficulty": "master",
-      "value": "12+",
-      "ds": 12.8,
-      "ds_source": "divingfish",
-      "detail_source": "divingfish",
-      "charter": "はっぴー",
-      "notes": {
-        "tap": 289,
-        "hold": 23,
-        "slide": 85,
-        "touch": 28,
-        "break": 7
-      },
-      "chart_tags": [
-        "跳拍"
       ]
     },
     {
@@ -146943,8 +149749,8 @@
       "type": "dx",
       "difficulty": "expert",
       "value": "12+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 12.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "鳩ホルダー",
       "notes": {
@@ -147444,8 +150250,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -147581,8 +150387,8 @@
       "type": "standard",
       "difficulty": "expert",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "はっぴー",
       "notes": {
@@ -147952,6 +150758,43 @@
       ]
     },
     {
+      "id": 10835,
+      "title": "Believe the Rainbow",
+      "aliases": [
+        "Believe the Rainbow",
+        "believe the rainbow",
+        "🌈",
+        "北面",
+        "别信彩虹",
+        "辉代主题曲",
+        "相信彩虹",
+        "彩虹",
+        "彩虹六号",
+        "相信LGBT",
+        "btr",
+        "彩虹桥",
+        "btr (共11个)"
+      ],
+      "artist": "Shoichiro Hirata feat.Sana",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "チャン@DP皆伝",
+      "notes": {
+        "tap": 259,
+        "hold": 25,
+        "slide": 116,
+        "touch": 96,
+        "break": 35
+      },
+      "chart_tags": []
+    },
+    {
       "id": 226,
       "title": "Blew Moon",
       "aliases": [
@@ -148051,6 +150894,32 @@
         "交互",
         "诈称谱"
       ]
+    },
+    {
+      "id": 11912,
+      "title": "Bring it on",
+      "aliases": [
+        "Bring it on",
+        "bring it on"
+      ],
+      "artist": "ROF-MAO",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.4,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel",
+      "notes": {
+        "tap": 572,
+        "hold": 84,
+        "slide": 87,
+        "touch": 59,
+        "break": 22
+      },
+      "chart_tags": []
     },
     {
       "id": 11032,
@@ -148855,8 +151724,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -148926,8 +151795,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "しろいろ",
       "notes": {
@@ -149299,8 +152168,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "サファ太",
       "notes": {
@@ -149703,8 +152572,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "シチミヘルツ",
       "notes": {
@@ -150550,8 +153419,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -150608,6 +153477,32 @@
         "扫键",
         "散打"
       ]
+    },
+    {
+      "id": 11911,
+      "title": "Overdose",
+      "aliases": [
+        "Overdose",
+        "overdose"
+      ],
+      "artist": "なとり",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "じゃこレモン",
+      "notes": {
+        "tap": 336,
+        "hold": 23,
+        "slide": 88,
+        "touch": 6,
+        "break": 15
+      },
+      "chart_tags": []
     },
     {
       "id": 11586,
@@ -150999,6 +153894,32 @@
       ]
     },
     {
+      "id": 11876,
+      "title": "Retribution ～ Cycle of Redemption ～",
+      "aliases": [
+        "Retribution ～ Cycle of Redemption ～",
+        "retribution ～ cycle of redemption ～"
+      ],
+      "artist": "Ardolf vs. Daily天利 (原曲： nm-y & Kry.exe)",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "13",
+      "ds": 13.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 640,
+        "hold": 57,
+        "slide": 36,
+        "touch": 40,
+        "break": 29
+      },
+      "chart_tags": []
+    },
+    {
       "id": 464,
       "title": "Revive The Rave",
       "aliases": [
@@ -151357,8 +154278,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "チャン@DP皆伝",
       "notes": {
@@ -152157,6 +155078,34 @@
       ]
     },
     {
+      "id": 11818,
+      "title": "World's end BLACKBOX",
+      "aliases": [
+        "World's end BLACKBOX",
+        "world's end blackbox",
+        "黑盒",
+        "世终黑盒"
+      ],
+      "artist": "打打だいず",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "13",
+      "ds": 13.1,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel",
+      "notes": {
+        "tap": 671,
+        "hold": 34,
+        "slide": 54,
+        "touch": 70,
+        "break": 50
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11394,
       "title": "World's end loneliness",
       "aliases": [
@@ -152578,8 +155527,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -152751,6 +155700,31 @@
         "slide": 115,
         "touch": 102,
         "break": 76
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11858,
+      "title": "お呪い",
+      "aliases": [
+        "お呪い"
+      ],
+      "artist": "なきそ",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "アマリリス",
+      "notes": {
+        "tap": 382,
+        "hold": 16,
+        "slide": 73,
+        "touch": 39,
+        "break": 39
       },
       "chart_tags": []
     },
@@ -154657,6 +157631,31 @@
       "chart_tags": []
     },
     {
+      "id": 11951,
+      "title": "サイエンス",
+      "aliases": [
+        "サイエンス"
+      ],
+      "artist": "MIMI",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 530,
+        "hold": 61,
+        "slide": 93,
+        "touch": 32,
+        "break": 34
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11609,
       "title": "サンバディ！",
       "aliases": [
@@ -154997,8 +157996,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.4,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "ぴちネコ",
       "notes": {
@@ -155332,6 +158331,40 @@
       ]
     },
     {
+      "id": 10199,
+      "title": "チルノのパーフェクトさんすう教室",
+      "aliases": [
+        "チルノのパーフェクトさんすう教室",
+        "琪露诺的完美算术教室",
+        "琪露诺的完美算数教室",
+        "数学课堂",
+        "⑨",
+        "算数教室",
+        "琪露诺",
+        "⑨章算数",
+        "baka",
+        "算术教室"
+      ],
+      "artist": "ARM＋夕野ヨシミ(IOSYS)feat. miko",
+      "category": "东方Project",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "まぐランド",
+      "notes": {
+        "tap": 457,
+        "hold": 43,
+        "slide": 107,
+        "touch": 49,
+        "break": 37
+      },
+      "chart_tags": []
+    },
+    {
       "id": 665,
       "title": "チルノのパーフェクトさんすう教室　⑨周年バージョン",
       "aliases": [
@@ -155468,8 +158501,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "fallback",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "fallback",
       "charter": "アミノハバキリ",
       "notes": {
@@ -155820,8 +158853,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Luxizhel",
       "notes": {
@@ -156028,8 +159061,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "はっぴー",
       "notes": {
@@ -156211,8 +159244,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "はっぴー",
       "notes": {
@@ -156618,7 +159651,7 @@
       ],
       "artist": "Shoichiro Hirata feat.Sana",
       "category": "舞萌",
-      "version": "舞萌DX 2025",
+      "version": "舞萌DX 2026",
       "type": "dx",
       "difficulty": "master",
       "value": "13",
@@ -156640,6 +159673,34 @@
         "定拍",
         "跳拍"
       ]
+    },
+    {
+      "id": 1736,
+      "title": "プリズム△▽リズム",
+      "aliases": [
+        "プリズム△▽リズム",
+        "棱镜节奏",
+        "prism rhythm",
+        "棱镜旋律",
+        "镜代主题歌"
+      ],
+      "artist": "Shoichiro Hirata feat.Sana",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "standard",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "譜面-100号",
+      "notes": {
+        "tap": 498,
+        "hold": 57,
+        "slide": 117,
+        "break": 13
+      },
+      "chart_tags": []
     },
     {
       "id": 11289,
@@ -157201,8 +160262,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -157317,6 +160378,36 @@
         "一笔画",
         "错位"
       ]
+    },
+    {
+      "id": 10187,
+      "title": "ローリンガール",
+      "aliases": [
+        "ローリンガール",
+        "roiling giri",
+        "rolling girl",
+        "翻滚少女",
+        "头皮屑",
+        "滚女"
+      ],
+      "artist": "wowaka",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.3,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel",
+      "notes": {
+        "tap": 463,
+        "hold": 49,
+        "slide": 109,
+        "touch": 32,
+        "break": 35
+      },
+      "chart_tags": []
     },
     {
       "id": 11105,
@@ -157529,7 +160620,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.5,
+      "ds": 13.4,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "はっぴー",
@@ -157590,7 +160681,8 @@
       "id": 11863,
       "title": "三日月ステップ 2023",
       "aliases": [
-        "三日月ステップ 2023"
+        "三日月ステップ 2023",
+        "三日月"
       ],
       "artist": "r-906",
       "category": "niconico＆VOCALOID™",
@@ -157907,34 +160999,6 @@
         "break": 64
       },
       "chart_tags": []
-    },
-    {
-      "id": 11197,
-      "title": "劣等上等",
-      "aliases": [
-        "劣等上等"
-      ],
-      "artist": "Giga / 鏡音リン・レン / Vivid BAD SQUAD「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-      "category": "niconico＆VOCALOID™",
-      "version": "舞萌DX 2025",
-      "type": "dx",
-      "difficulty": "master",
-      "value": "13",
-      "ds": 13.2,
-      "ds_source": "divingfish",
-      "detail_source": "divingfish",
-      "charter": "サファ太",
-      "notes": {
-        "tap": 368,
-        "hold": 21,
-        "slide": 88,
-        "touch": 35,
-        "break": 36
-      },
-      "chart_tags": [
-        "错位",
-        "星星谱"
-      ]
     },
     {
       "id": 11760,
@@ -158328,6 +161392,32 @@
       "chart_tags": []
     },
     {
+      "id": 11865,
+      "title": "少女A",
+      "aliases": [
+        "少女A",
+        "少女a"
+      ],
+      "artist": "椎名もた",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.3,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 686,
+        "hold": 29,
+        "slide": 91,
+        "touch": 15,
+        "break": 21
+      },
+      "chart_tags": []
+    },
+    {
       "id": 427,
       "title": "少女幻葬戦慄曲 ～ Necro Fantasia",
       "aliases": [
@@ -158387,6 +161477,31 @@
         "slide": 100,
         "touch": 23,
         "break": 10
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11866,
+      "title": "帝国少女",
+      "aliases": [
+        "帝国少女"
+      ],
+      "artist": "R Sound Design",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.3,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "カマボコホルダー",
+      "notes": {
+        "tap": 506,
+        "hold": 28,
+        "slide": 93,
+        "touch": 49,
+        "break": 21
       },
       "chart_tags": []
     },
@@ -158495,6 +161610,31 @@
         "slide": 122,
         "touch": 45,
         "break": 20
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11907,
+      "title": "彩りキャンバス",
+      "aliases": [
+        "彩りキャンバス"
+      ],
+      "artist": "SUGAR RUSH「ブルーアーカイブ -Blue Archive-」",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "アマリリス",
+      "notes": {
+        "tap": 333,
+        "hold": 28,
+        "slide": 56,
+        "touch": 22,
+        "break": 27
       },
       "chart_tags": []
     },
@@ -158847,6 +161987,56 @@
         "hold": 120,
         "slide": 71,
         "touch": 28,
+        "break": 30
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11916,
+      "title": "有頂天ドリーマーズ",
+      "aliases": [
+        "有頂天ドリーマーズ"
+      ],
+      "artist": "森羅万象",
+      "category": "东方Project",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.1,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Jack",
+      "notes": {
+        "tap": 481,
+        "hold": 37,
+        "slide": 74,
+        "touch": 18,
+        "break": 35
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11908,
+      "title": "死ぬな！",
+      "aliases": [
+        "死ぬな！"
+      ],
+      "artist": "こっちのけんと",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13",
+      "ds": 13.3,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "ロシェ@ペンギン",
+      "notes": {
+        "tap": 457,
+        "hold": 32,
+        "slide": 64,
+        "touch": 58,
         "break": 30
       },
       "chart_tags": []
@@ -159718,8 +162908,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "ニャイン",
       "notes": {
@@ -159812,7 +163002,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.1,
+      "ds": 13.2,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "きょむりん",
@@ -159887,8 +163077,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "13",
-      "ds": 13.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "はっぴー",
       "notes": {
@@ -160369,7 +163559,8 @@
       "title": "Amereistr",
       "aliases": [
         "Amereistr",
-        "amereistr"
+        "amereistr",
+        "美国人"
       ],
       "artist": "rN",
       "category": "舞萌",
@@ -160542,8 +163733,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "ミニミライト",
       "notes": {
@@ -160912,7 +164103,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.8,
+      "ds": 13.9,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Luxizhel",
@@ -161118,6 +164309,32 @@
       ]
     },
     {
+      "id": 11880,
+      "title": "CiRCLE CAMPAiGN",
+      "aliases": [
+        "CiRCLE CAMPAiGN",
+        "circle campaign"
+      ],
+      "artist": "サツキ feat.天音かなた",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13+",
+      "ds": 13.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 661,
+        "hold": 40,
+        "slide": 188,
+        "touch": 37,
+        "break": 39
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11751,
       "title": "Colorfull:Encounter",
       "aliases": [
@@ -161132,7 +164349,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.8,
+      "ds": 13.9,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "鳩ホルダー",
@@ -161325,8 +164542,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太",
       "notes": {
@@ -161518,8 +164735,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "アマリリス",
       "notes": {
@@ -162052,7 +165269,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.9,
+      "ds": 13.8,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Luxizhel",
@@ -162506,7 +165723,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.8,
+      "ds": 13.7,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Luxizhel",
@@ -162732,8 +165949,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -162765,8 +165982,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.8,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "鳩ホルダー",
       "notes": {
@@ -163259,6 +166476,32 @@
       ]
     },
     {
+      "id": 11875,
+      "title": "Leave All Behind",
+      "aliases": [
+        "Leave All Behind",
+        "leave all behind"
+      ],
+      "artist": "rider",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13+",
+      "ds": 13.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel",
+      "notes": {
+        "tap": 501,
+        "hold": 39,
+        "slide": 48,
+        "touch": 60,
+        "break": 36
+      },
+      "chart_tags": []
+    },
+    {
       "id": 232,
       "title": "Life Feels Good",
       "aliases": [
@@ -163449,6 +166692,32 @@
       ]
     },
     {
+      "id": 11826,
+      "title": "Lover's Trick",
+      "aliases": [
+        "Lover's Trick",
+        "lover's trick"
+      ],
+      "artist": "litmus*",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13+",
+      "ds": 13.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Jack",
+      "notes": {
+        "tap": 520,
+        "hold": 88,
+        "slide": 37,
+        "touch": 85,
+        "break": 18
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11491,
       "title": "Luminaria",
       "aliases": [
@@ -163485,6 +166754,32 @@
         "一笔画",
         "转圈"
       ]
+    },
+    {
+      "id": 11877,
+      "title": "Luminescence",
+      "aliases": [
+        "Luminescence",
+        "luminescence"
+      ],
+      "artist": "米虾Fomiki & 初云CLoudie",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13+",
+      "ds": 13.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Jack",
+      "notes": {
+        "tap": 599,
+        "hold": 40,
+        "slide": 72,
+        "touch": 129,
+        "break": 42
+      },
+      "chart_tags": []
     },
     {
       "id": 11676,
@@ -163572,7 +166867,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.7,
+      "ds": 13.6,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "はっぴー",
@@ -163843,6 +167138,32 @@
       ]
     },
     {
+      "id": 11881,
+      "title": "Magical Paradox",
+      "aliases": [
+        "Magical Paradox",
+        "magical paradox"
+      ],
+      "artist": "Mr.Asyu",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13+",
+      "ds": 13.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 737,
+        "hold": 82,
+        "slide": 102,
+        "touch": 45,
+        "break": 86
+      },
+      "chart_tags": []
+    },
+    {
       "id": 705,
       "title": "Mare Maris",
       "aliases": [
@@ -164061,6 +167382,32 @@
         "星星谱",
         "反手"
       ]
+    },
+    {
+      "id": 11874,
+      "title": "NO ONE YES MAN",
+      "aliases": [
+        "NO ONE YES MAN",
+        "no one yes man"
+      ],
+      "artist": "MYUKKE.",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13+",
+      "ds": 13.9,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "鳩ホルダー & Luxizhel",
+      "notes": {
+        "tap": 515,
+        "hold": 73,
+        "slide": 81,
+        "touch": 92,
+        "break": 66
+      },
+      "chart_tags": []
     },
     {
       "id": 11142,
@@ -164389,8 +167736,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Jack & はっぴー vs からめる & ぐるん",
       "notes": {
@@ -165805,8 +169152,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Luxizhel",
       "notes": {
@@ -166120,6 +169467,33 @@
       "chart_tags": []
     },
     {
+      "id": 11820,
+      "title": "Xaleid◆scopiX",
+      "aliases": [
+        "Xaleid◆scopiX",
+        "xaleid◆scopix",
+        "xx"
+      ],
+      "artist": "xi",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "expert",
+      "value": "13+",
+      "ds": 13.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 1017,
+        "hold": 103,
+        "slide": 90,
+        "touch": 75,
+        "break": 72
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11738,
       "title": "YKWTD",
       "aliases": [
@@ -166274,7 +169648,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.8,
+      "ds": 13.7,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Jack",
@@ -166767,7 +170141,8 @@
         "solidworks",
         "s∅lips",
         "唯我论",
-        "solidworks (共12个)"
+        "solidworks (共12个)",
+        "一百块钱"
       ],
       "artist": "rintaro soma",
       "category": "舞萌",
@@ -166957,6 +170332,31 @@
       ]
     },
     {
+      "id": 11859,
+      "title": "ありきたりな恋の歌",
+      "aliases": [
+        "ありきたりな恋の歌"
+      ],
+      "artist": "GYARI",
+      "category": "niconico＆VOCALOID™",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13+",
+      "ds": 13.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "鳩ホルダー",
+      "notes": {
+        "tap": 503,
+        "hold": 53,
+        "slide": 122,
+        "touch": 136,
+        "break": 117
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11867,
       "title": "うぇいびー",
       "aliases": [
@@ -167136,7 +170536,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.8,
+      "ds": 13.7,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "ぴちネコ",
@@ -167190,6 +170590,32 @@
         "hold": 70,
         "slide": 84,
         "break": 45
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11909,
+      "title": "どんぐりGAME",
+      "aliases": [
+        "どんぐりGAME",
+        "どんぐりgame"
+      ],
+      "artist": "こっちのけんと",
+      "category": "流行&动漫",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13+",
+      "ds": 13.6,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 326,
+        "hold": 13,
+        "slide": 189,
+        "touch": 57,
+        "break": 23
       },
       "chart_tags": []
     },
@@ -167440,7 +170866,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.7,
+      "ds": 13.6,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "7.3Hz＋Jack",
@@ -167643,6 +171069,31 @@
       "chart_tags": []
     },
     {
+      "id": 11899,
+      "title": "イーヴィルガール",
+      "aliases": [
+        "イーヴィルガール"
+      ],
+      "artist": "Fushi feat.吉乃",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "13+",
+      "ds": 13.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel & 鳩ホルダー",
+      "notes": {
+        "tap": 782,
+        "hold": 128,
+        "slide": 78,
+        "touch": 65,
+        "break": 67
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11807,
       "title": "ウタヒメナイトストーム",
       "aliases": [
@@ -167756,8 +171207,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "はっぴー",
       "notes": {
@@ -167791,7 +171242,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.7,
+      "ds": 13.6,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太",
@@ -167891,8 +171342,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "みそかつ侍",
       "notes": {
@@ -168126,8 +171577,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -168318,8 +171769,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "はっぴー",
       "notes": {
@@ -168530,7 +171981,8 @@
         "ピポピポ -people people- feat. ななひら",
         "people",
         "peoplepeople",
-        "人人"
+        "人人",
+        "破琵琶"
       ],
       "artist": "Neko Hacker",
       "category": "其他游戏",
@@ -168718,7 +172170,7 @@
       "type": "dx",
       "difficulty": "remaster",
       "value": "13+",
-      "ds": 13.7,
+      "ds": 13.6,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太",
@@ -168743,8 +172195,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "メロンポップ",
       "notes": {
@@ -168928,7 +172380,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.8,
+      "ds": 13.9,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太",
@@ -168965,8 +172417,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "アマリリスせんせえ with ぴちネコせんせえ",
       "notes": {
@@ -169088,8 +172540,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "じゃこレモン",
       "notes": {
@@ -169625,8 +173077,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -169818,7 +173270,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.8,
+      "ds": 13.9,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "あまくちジンジャー",
@@ -169889,8 +173341,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太",
       "notes": {
@@ -169960,8 +173412,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 13.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Luxizhel",
       "notes": {
@@ -170342,7 +173794,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.7,
+      "ds": 13.6,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Jack",
@@ -170535,7 +173987,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "13+",
-      "ds": 13.9,
+      "ds": 13.8,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "はっぴー",
@@ -171478,7 +174930,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.1,
+      "ds": 14.0,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Jack",
@@ -171548,6 +175000,32 @@
       ]
     },
     {
+      "id": 1819,
+      "title": "AFTER PANDORA",
+      "aliases": [
+        "AFTER PANDORA",
+        "after pandora",
+        "后潘"
+      ],
+      "artist": "削除",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "standard",
+      "difficulty": "master",
+      "value": "14",
+      "ds": 14.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 428,
+        "hold": 21,
+        "slide": 102,
+        "break": 25
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11238,
       "title": "AMABIE",
       "aliases": [
@@ -171567,8 +175045,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "はっぴー",
       "notes": {
@@ -171679,7 +175157,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.4,
+      "ds": 14.5,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "鳩ホルダー",
@@ -172040,8 +175518,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "The ALiEN",
       "notes": {
@@ -172657,8 +176135,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "譜面-100号",
       "notes": {
@@ -172791,6 +176269,32 @@
       ]
     },
     {
+      "id": 11900,
+      "title": "Dazzle hop",
+      "aliases": [
+        "Dazzle hop",
+        "dazzle hop"
+      ],
+      "artist": "Sampling Masters MEGA",
+      "category": "音击/中二节奏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "14",
+      "ds": 14.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 593,
+        "hold": 58,
+        "slide": 111,
+        "touch": 78,
+        "break": 13
+      },
+      "chart_tags": []
+    },
+    {
       "id": 261,
       "title": "Death Scythe",
       "aliases": [
@@ -172911,7 +176415,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.2,
+      "ds": 14.3,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "ぴちネコ",
@@ -173078,7 +176582,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.0,
+      "ds": 14.2,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太 & 鳩ホルダー",
@@ -173186,6 +176690,32 @@
         "大位移",
         "底力谱"
       ]
+    },
+    {
+      "id": 11917,
+      "title": "Eureka",
+      "aliases": [
+        "Eureka",
+        "eureka"
+      ],
+      "artist": "sasakure.UK × ArmyTom (w/z Bitplane)",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "14",
+      "ds": 14.1,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Luxizhel vs サファ太",
+      "notes": {
+        "tap": 629,
+        "hold": 112,
+        "slide": 72,
+        "touch": 60,
+        "break": 34
+      },
+      "chart_tags": []
     },
     {
       "id": 820,
@@ -173478,8 +177008,8 @@
       "type": "standard",
       "difficulty": "remaster",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "玉子豆腐",
       "notes": {
@@ -173810,7 +177340,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.2,
+      "ds": 14.1,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Luxizhel",
@@ -174796,7 +178326,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.1,
+      "ds": 14.2,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Jack",
@@ -175006,8 +178536,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Revo@LC",
       "notes": {
@@ -175199,6 +178729,58 @@
         "扫键",
         "绝赞段"
       ]
+    },
+    {
+      "id": 11821,
+      "title": "Ref:rain (for 7th Heaven)",
+      "aliases": [
+        "Ref:rain (for 7th Heaven)",
+        "ref:rain (for 7th heaven)"
+      ],
+      "artist": "カモメサノエレクトリックオーケストラ include Limonène",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "14",
+      "ds": 14.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Jack + Soma",
+      "notes": {
+        "tap": 777,
+        "hold": 107,
+        "slide": 147,
+        "touch": 147,
+        "break": 47
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11876,
+      "title": "Retribution ～ Cycle of Redemption ～",
+      "aliases": [
+        "Retribution ～ Cycle of Redemption ～",
+        "retribution ～ cycle of redemption ～"
+      ],
+      "artist": "Ardolf vs. Daily天利 (原曲： nm-y & Kry.exe)",
+      "category": "其他游戏",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "14",
+      "ds": 14.4,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 726,
+        "hold": 100,
+        "slide": 93,
+        "touch": 64,
+        "break": 105
+      },
+      "chart_tags": []
     },
     {
       "id": 11281,
@@ -175799,7 +179381,7 @@
       "type": "standard",
       "difficulty": "remaster",
       "value": "14",
-      "ds": 14.0,
+      "ds": 14.2,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "チャン@DP皆伝",
@@ -175886,8 +179468,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "小鳥遊さん vs LabiLabi",
       "notes": {
@@ -175943,8 +179525,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "某S氏",
       "notes": {
@@ -176174,6 +179756,32 @@
         "转圈",
         "爆发"
       ]
+    },
+    {
+      "id": 11906,
+      "title": "Unwelcome School",
+      "aliases": [
+        "Unwelcome School",
+        "unwelcome school"
+      ],
+      "artist": "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "remaster",
+      "value": "14",
+      "ds": 14.1,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "はっぴー",
+      "notes": {
+        "tap": 706,
+        "hold": 17,
+        "slide": 152,
+        "touch": 37,
+        "break": 48
+      },
+      "chart_tags": []
     },
     {
       "id": 384,
@@ -176618,8 +180226,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "Jack & Licorice Gunjyo",
       "notes": {
@@ -176654,7 +180262,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.3,
+      "ds": 14.4,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太",
@@ -176907,7 +180515,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.2,
+      "ds": 14.3,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太",
@@ -177331,8 +180939,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "チャン@DP皆伝",
       "notes": {
@@ -177736,6 +181344,31 @@
         "hold": 26,
         "slide": 44,
         "break": 38
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11918,
+      "title": "ニルヴの心臓",
+      "aliases": [
+        "ニルヴの心臓"
+      ],
+      "artist": "TJ.hangneil + Atomic Sphere feat.Annabel",
+      "category": "其他游戏",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "14",
+      "ds": 14.3,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "サファ太",
+      "notes": {
+        "tap": 585,
+        "hold": 111,
+        "slide": 72,
+        "touch": 33,
+        "break": 79
       },
       "chart_tags": []
     },
@@ -178464,6 +182097,32 @@
       ]
     },
     {
+      "id": 11882,
+      "title": "殿ッ！？ご乱心！？",
+      "aliases": [
+        "殿ッ！？ご乱心！？",
+        "乱心"
+      ],
+      "artist": "Shu feat. 天羽しろっぷ",
+      "category": "舞萌",
+      "version": "舞萌DX 2027",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "14",
+      "ds": 14.2,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "ぴちネコ",
+      "notes": {
+        "tap": 498,
+        "hold": 81,
+        "slide": 98,
+        "touch": 96,
+        "break": 112
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11103,
       "title": "渦状銀河のシンフォニエッタ",
       "aliases": [
@@ -178491,8 +182150,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "ぴちネコ",
       "notes": {
@@ -178683,8 +182342,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "ロシェ@ペンギン",
       "notes": {
@@ -178718,7 +182377,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.2,
+      "ds": 14.1,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "ロシェ@ペンギン",
@@ -178760,8 +182419,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "小鳥遊さん vs 華火職人",
       "notes": {
@@ -178935,8 +182594,8 @@
       "type": "standard",
       "difficulty": "master",
       "value": "14",
-      "ds": 14.6,
-      "ds_source": "divingfish",
+      "ds": null,
+      "ds_source": null,
       "detail_source": "divingfish",
       "charter": "某S氏",
       "notes": {
@@ -179080,6 +182739,36 @@
         "大位移",
         "爆发"
       ]
+    },
+    {
+      "id": 11810,
+      "title": "ATLAS RUSH",
+      "aliases": [
+        "ATLAS RUSH",
+        "atlas rush",
+        "rice",
+        "🍚",
+        "米饭",
+        "饭是起源"
+      ],
+      "artist": "kanone",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "14+",
+      "ds": 14.7,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "BELiZHEL",
+      "notes": {
+        "tap": 763,
+        "hold": 42,
+        "slide": 103,
+        "touch": 28,
+        "break": 109
+      },
+      "chart_tags": []
     },
     {
       "id": 812,
@@ -179275,8 +182964,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 14.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太 vs -ZONE- SaFaRi",
       "notes": {
@@ -179313,7 +183002,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": 14.7,
+      "ds": 14.6,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Safazhel",
@@ -179666,8 +183355,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 14.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "The Dove",
       "notes": {
@@ -180413,8 +184102,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 14.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "rintaro soma",
       "notes": {
@@ -180607,8 +184296,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 14.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "jacK on Phoenix & -ZONE- SaFaRi",
       "notes": {
@@ -180684,6 +184373,34 @@
       ]
     },
     {
+      "id": 11818,
+      "title": "World's end BLACKBOX",
+      "aliases": [
+        "World's end BLACKBOX",
+        "world's end blackbox",
+        "黑盒",
+        "世终黑盒"
+      ],
+      "artist": "打打だいず",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "14+",
+      "ds": 14.9,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "7sRef -DOVE-",
+      "notes": {
+        "tap": 831,
+        "hold": 137,
+        "slide": 116,
+        "touch": 115,
+        "break": 123
+      },
+      "chart_tags": []
+    },
+    {
       "id": 11394,
       "title": "World's end loneliness",
       "aliases": [
@@ -180734,6 +184451,33 @@
         "一笔画",
         "交互"
       ]
+    },
+    {
+      "id": 11820,
+      "title": "Xaleid◆scopiX",
+      "aliases": [
+        "Xaleid◆scopiX",
+        "xaleid◆scopix",
+        "xx"
+      ],
+      "artist": "xi",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "14+",
+      "ds": 14.9,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "KALEIDXSCOPE",
+      "notes": {
+        "tap": 1556,
+        "hold": 143,
+        "slide": 168,
+        "touch": 93,
+        "break": 221
+      },
+      "chart_tags": []
     },
     {
       "id": 746,
@@ -180811,8 +184555,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 14.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "red phoenix",
       "notes": {
@@ -180899,7 +184643,8 @@
         "solidworks",
         "s∅lips",
         "唯我论",
-        "solidworks (共12个)"
+        "solidworks (共12个)",
+        "一百块钱"
       ],
       "artist": "rintaro soma",
       "category": "舞萌",
@@ -181050,8 +184795,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 14.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "BELiZHEL",
       "notes": {
@@ -181122,7 +184867,8 @@
         "åntinomiε",
         "太空熊2",
         "二律背反",
-        "太空熊二"
+        "太空熊二",
+        "二驴背饭"
       ],
       "artist": "ああ…翡翠茶漬け…",
       "category": "舞萌",
@@ -181130,8 +184876,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 14.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "SAFARi☆CAT",
       "notes": {
@@ -181200,8 +184946,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 14.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "舞舞10年ズ ～ファイナル～",
       "notes": {
@@ -181490,8 +185236,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 14.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "Jack",
       "notes": {
@@ -181569,7 +185315,7 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": 14.7,
+      "ds": 14.6,
       "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "サファ太 vs Luxizhel",
@@ -181611,8 +185357,8 @@
       "type": "dx",
       "difficulty": "master",
       "value": "14+",
-      "ds": null,
-      "ds_source": null,
+      "ds": 14.6,
+      "ds_source": "divingfish",
       "detail_source": "divingfish",
       "charter": "はっぴー",
       "notes": {
@@ -181654,6 +185400,33 @@
         "hold": 43,
         "slide": 71,
         "break": 46
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 12025,
+      "title": "魔法仕掛けのファンタジア",
+      "aliases": [
+        "魔法仕掛けのファンタジア",
+        "干脆面",
+        "魔法士"
+      ],
+      "artist": "igel",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "master",
+      "value": "14+",
+      "ds": 14.8,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "lynx magical symphony",
+      "notes": {
+        "tap": 620,
+        "hold": 97,
+        "slide": 87,
+        "touch": 105,
+        "break": 146
       },
       "chart_tags": []
     }
@@ -181704,6 +185477,33 @@
         "hold": 72,
         "slide": 90,
         "break": 15
+      },
+      "chart_tags": []
+    },
+    {
+      "id": 11820,
+      "title": "Xaleid◆scopiX",
+      "aliases": [
+        "Xaleid◆scopiX",
+        "xaleid◆scopix",
+        "xx"
+      ],
+      "artist": "xi",
+      "category": "舞萌",
+      "version": "舞萌DX 2026",
+      "type": "dx",
+      "difficulty": "remaster",
+      "value": "15",
+      "ds": 15.0,
+      "ds_source": "divingfish",
+      "detail_source": "divingfish",
+      "charter": "Xaleid◆scopiX",
+      "notes": {
+        "tap": 1590,
+        "hold": 173,
+        "slide": 103,
+        "touch": 134,
+        "break": 222
       },
       "chart_tags": []
     },

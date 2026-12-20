@@ -19,7 +19,7 @@ class SnapshotTests(unittest.TestCase):
                        'level': '4', 'internalLevelValue': 4.0, 'notes': {'tap': 10},
                        'noteDesigner': '-'}
 
-    def build(self, details=None, aliases=None):
+    def build(self, details=None, aliases=None, issues=None):
         details = [self.detail] if details is None else details
         def fetch(url, timeout):
             if url == u.CN_MAIDATA_URL:
@@ -39,7 +39,7 @@ class SnapshotTests(unittest.TestCase):
                  'title': 'Test', 'artist': 'Artist', 'type': 'standard',
                  'difficulty': 'basic', 'aliases': ['Old alias'], 'chart_tags': ['交互'],
                  'ds': 4.0, 'id': 1} ]):
-            return u.build_snapshot(1)
+            return u.build_snapshot(1, issues=issues)
 
     def test_alias_failure_keeps_alias_and_chart_tags(self):
         songs, rows = self.build()
@@ -80,15 +80,54 @@ class SnapshotTests(unittest.TestCase):
         songs = json.loads(u.SONGS_FILE.read_text())
         rows = u.load_old_rows()
         u.validate_snapshot(songs, rows)
-        self.assertEqual((len(songs), len(rows)), (1293, 5516))
+        self.assertEqual((len(songs), len(rows)), (1324, 5658))
         self.assertEqual({s['std_id'] for s in songs if s['title'] == 'Link'}, {131, 383})
         self.assertTrue(all(r['id'] is not None for r in rows))
 
     def test_ds_threshold_and_nonfinite_values(self):
-        self.assertEqual(u.ds_label(12.6), '12')
-        self.assertEqual(u.ds_label(12.7), '12+')
-        for value in (None, 'bad', float('nan'), float('inf'), 0):
+        for n in range(7, 15):
+            for tenth, suffix in ((5, ""), (6, "+"), (9, "+")):
+                self.assertEqual(u.ds_label(f"{n}.{tenth}"), f"{n}{suffix}")
+        for n in range(1, 7):
+            self.assertEqual(u.ds_label(f"{n}.9"), str(n))
+        self.assertEqual(u.ds_label(15.0), '15')
+        for value in (None, 'bad', float('nan'), float('inf'), 0, 15.1, 12.599):
             self.assertIsNone(u.ds_label(value))
+
+    def test_plus_boundary_requires_both_sources_to_agree(self):
+        self.song['lev_bas'] = '13+'
+        issues = []
+        detail = dict(self.detail, level='13+', internalLevelValue=13.6)
+        _, rows = self.build([detail], issues=issues)
+        self.assertEqual(rows[0]['ds'], 13.6)
+        self.assertFalse(issues)
+        _, rows = self.build([dict(detail, level='13')], issues=issues)
+        self.assertIsNone(rows[0]['ds'])
+        self.assertEqual(issues[0]['reason'], 'display_level_mismatch')
+        self.assertEqual(issues[0]['cn_level'], '13+')
+        self.assertEqual(issues[0]['source_ds'], 13.6)
+
+    def test_malformed_constant_can_be_reported(self):
+        issues = []
+        _, rows = self.build([dict(self.detail, internalLevelValue=float('nan'))], issues=issues)
+        self.assertIsNone(rows[0]['ds'])
+        self.assertEqual(issues[0]['reason'], 'invalid_constant')
+        json.dumps(issues, allow_nan=False)
+
+    def test_known_chart_identity_is_not_replaced(self):
+        issues = []
+        _, rows = self.build([dict(self.detail, songId='2')], issues=issues)
+        self.assertEqual(rows[0]['id'], 1)
+        self.assertIsNone(rows[0]['ds'])
+        self.assertEqual(issues[0]['reason'], 'missing_detail')
+        self.assertEqual(rows[0]['chart_tags'], ['交互'])
+
+    def test_impossible_display_bands_rejected(self):
+        for label in ('6+', '15+'):
+            self.song['lev_bas'] = label
+            songs, rows = self.build()
+            with self.assertRaisesRegex(ValueError, '无效显示等级'):
+                u.validate_snapshot(songs, rows)
 
     def test_offline_render_is_repeatable(self):
         songs = json.loads(u.SONGS_FILE.read_text())

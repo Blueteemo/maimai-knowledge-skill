@@ -19,9 +19,9 @@ from __future__ import annotations
 
 import argparse
 import csv
+from decimal import Decimal, InvalidOperation
 import io
 import json
-import math
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -97,7 +97,7 @@ VERSION_ORDER = [
     "maimai", "maimai PLUS", "GreeN", "GreeN PLUS", "ORANGE", "ORANGE PLUS",
     "PiNK", "PiNK PLUS", "MURASAKi", "MURASAKi PLUS", "MiLK", "MiLK PLUS",
     "FiNALE", "舞萌DX", "舞萌DX 2021", "舞萌DX 2022", "舞萌DX 2023",
-    "舞萌DX 2024", "舞萌DX 2025", "舞萌DX 2026",
+    "舞萌DX 2024", "舞萌DX 2025", "舞萌DX 2026", "舞萌DX 2027",
 ]
 
 
@@ -133,15 +133,18 @@ def title_norm(value: str) -> str:
 
 
 def ds_label(value: Any) -> Optional[str]:
+    """CN1.60 常规谱面：7–14 档从 .6 起带 +，其余不带 +。"""
     try:
-        number = float(value)
-    except (TypeError, ValueError):
+        number = Decimal(str(value))
+    except (InvalidOperation, ValueError):
         return None
-    if not math.isfinite(number) or not 1 <= number <= 15:
+    if not number.is_finite() or not 1 <= number <= 15:
         return None
-    integer = int(number)
-    tenth = round((number - integer) * 10)
-    return f"{integer}+" if tenth >= 7 else str(integer)
+    scaled = number * 10
+    if scaled != scaled.to_integral_value():
+        return None
+    integer, tenth = divmod(int(scaled), 10)
+    return f"{integer}+" if 7 <= integer <= 14 and tenth >= 6 else str(integer)
 
 
 def load_old_rows() -> List[Dict[str, Any]]:
@@ -232,6 +235,7 @@ def choose_group(
     typ: str,
     by_title: Dict[str, List[Dict[str, Any]]],
     all_detail_rows: List[Dict[str, Any]],
+    preferred_id: Optional[str] = None,
 ) -> Optional[Tuple[str, List[Dict[str, Any]]]]:
     candidates = [r for r in by_title.get(song["title"], []) if r["sheetType"] == typ]
     if not candidates:
@@ -254,6 +258,9 @@ def choose_group(
     groups: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
     for row in candidates:
         groups[str(row["songId"])].append(row)
+
+    if preferred_id is not None:
+        return (preferred_id, groups[preferred_id]) if preferred_id in groups else None
 
     scored = []
     for sid, rows in groups.items():
@@ -325,7 +332,8 @@ def render_song(song: Dict[str, Any]) -> str:
 
 def build_snapshot(timeout: int, cn_file: Optional[Path] = None,
                    details_file: Optional[Path] = None, aliases_file: Optional[Path] = None,
-                   fallback_file: Optional[Path] = None) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+                   fallback_file: Optional[Path] = None,
+                   issues: Optional[List[Dict[str, Any]]] = None) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
     cn = json.loads(cn_file.read_text(encoding="utf-8")) if cn_file else fetch_json(CN_MAIDATA_URL, timeout)
     if not isinstance(cn, list) or not cn:
         raise ValueError("国服曲库为空或格式错误，拒绝写入")
@@ -404,20 +412,19 @@ def build_snapshot(timeout: int, cn_file: Optional[Path] = None,
                        if title == title_norm(song["title"]) and artist_matches(song.get("artist", ""), s.get("artist", ""))]
             if len(matches) == 1:
                 annotation = matches[0]
-        chosen = {
-            typ: (choose_group(song, typ, by_title, detail_rows)
-                  or choose_group(song, typ, fallback_by_title, fallback_rows))
-                  if any(song.get(k) for k in CN_KEYS[typ]) else None
-            for typ in ("std", "dx")
-        }
-        ids = {typ: (chosen[typ][0] if chosen[typ] else None) for typ in ("std", "dx")}
+        chosen = {}
+        ids = {}
         for typ in ("std", "dx"):
-            if ids[typ] is None:
-                old_ids = {str(r["id"]) for diff in DIFFICULTIES
-                           if song.get(CN_KEYS[typ][DIFFICULTIES.index(diff)])
-                           for r in [old_for(song, typ, diff)] if r and r.get("id") is not None}
-                if len(old_ids) == 1:
-                    ids[typ] = next(iter(old_ids))
+            if not any(song.get(k) for k in CN_KEYS[typ]):
+                chosen[typ] = ids[typ] = None
+                continue
+            old_ids = {str(r["id"]) for diff in DIFFICULTIES
+                       if song.get(CN_KEYS[typ][DIFFICULTIES.index(diff)])
+                       for r in [old_for(song, typ, diff)] if r and r.get("id") is not None}
+            preferred_id = next(iter(old_ids)) if len(old_ids) == 1 else None
+            chosen[typ] = (choose_group(song, typ, by_title, detail_rows, preferred_id)
+                           or choose_group(song, typ, fallback_by_title, fallback_rows, preferred_id))
+            ids[typ] = chosen[typ][0] if chosen[typ] else preferred_id
 
         aliases = [song["title"]]
         aliases.extend(annotation.get("aliases") or [])
@@ -448,15 +455,32 @@ def build_snapshot(timeout: int, cn_file: Optional[Path] = None,
 
                 ds = None
                 ds_source = None
-                if detail and detail.get("internalLevelValue") is not None:
-                    candidate = detail["internalLevelValue"]
-                    if ds_label(candidate) == value:
-                        ds = float(candidate)
-                        ds_source = detail["source"]
-                # 最新源冲突时不回填旧定数，以免把过时值当作国服精确定数。
-                if detail is None and old and old.get("ds") is not None and ds_label(old["ds"]) == value:
-                    ds = float(old["ds"])
-                    ds_source = "local"
+                source_level = detail.get("level") if detail else None
+                candidate = detail.get("internalLevelValue") if detail else None
+                derived = ds_label(candidate)
+                reason = None
+                if detail is None:
+                    reason = "missing_detail"
+                elif candidate is None:
+                    reason = "missing_constant"
+                elif derived is None:
+                    reason = "invalid_constant"
+                elif source_level != value:
+                    reason = "display_level_mismatch"
+                elif derived != value:
+                    reason = "constant_band_mismatch"
+                else:
+                    ds = float(candidate)
+                    ds_source = detail["source"]
+                if reason and issues is not None:
+                    issues.append({
+                        "title": song["title"], "artist": song.get("artist", ""),
+                        "id": ids[typ], "type": TYPE_OUT[typ], "difficulty": diff,
+                        "cn_level": value, "source": detail["source"] if detail else None,
+                        "source_level": source_level,
+                        "source_ds": str(candidate) if candidate is not None and derived is None else candidate,
+                        "derived_level": derived, "reason": reason,
+                    })
 
                 chart_tags = list(dict.fromkeys((old or {}).get("chart_tags") or []))
                 if chart_tags:
@@ -532,7 +556,7 @@ def validate_snapshot(songs: List[Dict[str, Any]], rows: List[Dict[str, Any]]) -
         expected_id = songs_by_key[identity(r["title"], r["artist"])]["std_id" if r["type"] == "standard" else "dx_id"]
         if r["id"] != expected_id:
             raise ValueError("歌曲与谱面ID不一致")
-        if not re.fullmatch(r"(?:[1-9]|1[0-4])\+?|15", r["value"]):
+        if not re.fullmatch(r"(?:[1-6]|[7-9]\+?|1[0-4]\+?|15)", r["value"]):
             raise ValueError(f"无效显示等级: {r['value']}")
         if r["ds"] is not None and ds_label(r["ds"]) != r["value"]:
             raise ValueError("定数与显示等级不一致")
@@ -639,6 +663,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--timeout", type=int, default=30)
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--report", type=Path, help="将未采用的定数差异另存为 JSON，可与 --dry-run 一起使用")
     parser.add_argument("--cn-file", type=Path, help="使用本地国服源 JSON")
     parser.add_argument("--details-file", type=Path, help="使用本地水鱼 JSON 或备用 CSV")
     parser.add_argument("--fallback-file", type=Path, help="使用本地备用 CSV 补缺")
@@ -647,13 +672,21 @@ def main() -> None:
     parser.add_argument("--render-only", action="store_true", help="离线重建 Markdown 和索引")
     args = parser.parse_args()
 
+    if args.report and (args.validate_only or args.render_only):
+        parser.error("--report 只用于从数据源更新，不能与离线校验或渲染组合")
+    issues: List[Dict[str, Any]] = []
     if args.validate_only or args.render_only:
         songs = json.loads(SONGS_FILE.read_text(encoding="utf-8"))
         level_rows = load_old_rows()
     else:
-        songs, level_rows = build_snapshot(args.timeout, args.cn_file, args.details_file, args.aliases_file, args.fallback_file)
+        songs, level_rows = build_snapshot(args.timeout, args.cn_file, args.details_file, args.aliases_file, args.fallback_file, issues)
     validate_snapshot(songs, level_rows)
     print(f"歌曲记录: {len(songs)}；谱面记录: {len(level_rows)}")
+    if args.report:
+        args.report.write_text(json.dumps({
+            "summary": dict(sorted(Counter(issue["reason"] for issue in issues).items())),
+            "issues": issues,
+        }, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     if args.dry_run or args.validate_only:
         return
     write_snapshot(songs, level_rows)

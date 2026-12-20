@@ -1,8 +1,8 @@
 # 东方Project
 
-本分类共有 137 条歌曲记录。
+本分类共有 138 条歌曲记录。
 
-## GreeN (6首)
+## GreeN (5首)
 
 ## Bad Apple!! feat nomico
 
@@ -23,32 +23,6 @@
 - Re:Master: 12+
 
 **标签**: GreeN, Masayoshi Minoshima, 东方Project
-
----
-
-## チルノのパーフェクトさんすう教室
-
-**ID**: 199
-**艺术家**: ARM＋夕野ヨシミ(IOSYS)feat. miko
-**分类**: 东方Project
-**版本**: GreeN
-
-**别名**: チルノのパーフェクトさんすう教室, 琪露诺的完美算术教室, 琪露诺的完美算数教室, 数学课堂, ⑨, 算数教室, 琪露诺, ⑨章算数, baka, 算术教室
-
-### 难度信息
-
-**标准谱面**:
-- Basic: 4
-- Advanced: 6
-- Expert: 9
-- Master: 12
-- Re:Master: 无
-
-### 谱面特征
-
-**MASTER**: 转圈
-
-**标签**: ARM＋夕野ヨシミ(IOSYS)feat. miko, GreeN, 东方Project, 转圈
 
 ---
 
@@ -3542,5 +3516,63 @@
 - Re:Master: 无
 
 **标签**: ビートまりお×まろん, 东方Project, 舞萌DX 2026
+
+---
+
+## 舞萌DX 2027 (2首)
+
+## チルノのパーフェクトさんすう教室
+
+**ID**: 199
+**DX ID**: 10199
+**艺术家**: ARM＋夕野ヨシミ(IOSYS)feat. miko
+**分类**: 东方Project
+**版本**: 舞萌DX 2027
+
+**别名**: チルノのパーフェクトさんすう教室, 琪露诺的完美算术教室, 琪露诺的完美算数教室, 数学课堂, ⑨, 算数教室, 琪露诺, ⑨章算数, baka, 算术教室
+
+### 难度信息
+
+**标准谱面**:
+- Basic: 4
+- Advanced: 6
+- Expert: 9
+- Master: 12
+- Re:Master: 无
+
+**DX谱面**:
+- Basic: 3
+- Advanced: 6
+- Expert: 9+
+- Master: 13
+- Re:Master: 无
+
+### 谱面特征
+
+**MASTER**: 转圈
+
+**标签**: ARM＋夕野ヨシミ(IOSYS)feat. miko, 东方Project, 舞萌DX 2027, 转圈
+
+---
+
+## 有頂天ドリーマーズ
+
+**ID**: 11916
+**艺术家**: 森羅万象
+**分类**: 东方Project
+**版本**: 舞萌DX 2027
+
+**别名**: 有頂天ドリーマーズ
+
+### 难度信息
+
+**DX谱面**:
+- Basic: 4
+- Advanced: 7
+- Expert: 10+
+- Master: 13
+- Re:Master: 无
+
+**标签**: 东方Project, 森羅万象, 舞萌DX 2027
 
 ---

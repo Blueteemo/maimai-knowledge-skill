@@ -4061,11 +4061,11 @@
   {
     "id": 187,
     "std_id": 187,
-    "dx_id": null,
+    "dx_id": 10187,
     "title": "ローリンガール",
     "artist": "wowaka",
     "category": "niconico＆VOCALOID™",
-    "version": "GreeN",
+    "version": "舞萌DX 2026",
     "aliases": [
       "ローリンガール",
       "roiling giri",
@@ -4084,10 +4084,10 @@
         "remaster": null
       },
       "dx": {
-        "basic": null,
-        "advanced": null,
-        "expert": null,
-        "master": null,
+        "basic": "4",
+        "advanced": "7+",
+        "expert": "10+",
+        "master": "13",
         "remaster": null
       }
     },
@@ -4099,13 +4099,13 @@
       ]
     },
     "tags": [
-      "GreeN",
       "VOCALOID™",
       "niconico",
       "niconico＆VOCALOID™",
       "wowaka",
       "一笔画",
       "大位移",
+      "舞萌DX 2026",
       "诈称谱"
     ]
   },
@@ -9715,11 +9715,11 @@
   {
     "id": 199,
     "std_id": 199,
-    "dx_id": null,
+    "dx_id": 10199,
     "title": "チルノのパーフェクトさんすう教室",
     "artist": "ARM＋夕野ヨシミ(IOSYS)feat. miko",
     "category": "东方Project",
-    "version": "GreeN",
+    "version": "舞萌DX 2027",
     "aliases": [
       "チルノのパーフェクトさんすう教室",
       "琪露诺的完美算术教室",
@@ -9742,10 +9742,10 @@
         "remaster": null
       },
       "dx": {
-        "basic": null,
-        "advanced": null,
-        "expert": null,
-        "master": null,
+        "basic": "3",
+        "advanced": "6",
+        "expert": "9+",
+        "master": "13",
         "remaster": null
       }
     },
@@ -9756,8 +9756,8 @@
     },
     "tags": [
       "ARM＋夕野ヨシミ(IOSYS)feat. miko",
-      "GreeN",
       "东方Project",
+      "舞萌DX 2027",
       "转圈"
     ]
   },
@@ -26543,11 +26543,11 @@
   {
     "id": 835,
     "std_id": 835,
-    "dx_id": null,
+    "dx_id": 10835,
     "title": "Believe the Rainbow",
     "artist": "Shoichiro Hirata feat.Sana",
     "category": "舞萌",
-    "version": "FiNALE",
+    "version": "舞萌DX 2026",
     "aliases": [
       "Believe the Rainbow",
       "believe the rainbow",
@@ -26573,10 +26573,10 @@
         "remaster": null
       },
       "dx": {
-        "basic": null,
-        "advanced": null,
-        "expert": null,
-        "master": null,
+        "basic": "2",
+        "advanced": "6",
+        "expert": "9+",
+        "master": "13",
         "remaster": null
       }
     },
@@ -26590,13 +26590,13 @@
       ]
     },
     "tags": [
-      "FiNALE",
       "Shoichiro Hirata feat.Sana",
       "一笔画",
       "星星谱",
       "水",
       "绝赞段",
       "舞萌",
+      "舞萌DX 2026",
       "转圈"
     ]
   },
@@ -43664,7 +43664,8 @@
       "solidworks",
       "s∅lips",
       "唯我论",
-      "solidworks (共12个)"
+      "solidworks (共12个)",
+      "一百块钱"
     ],
     "image_file": "8043243d47cacaee.png",
     "difficulty": {
@@ -62858,50 +62859,6 @@
     ]
   },
   {
-    "id": 11197,
-    "std_id": null,
-    "dx_id": 11197,
-    "title": "劣等上等",
-    "artist": "Giga / 鏡音リン・レン / Vivid BAD SQUAD「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-    "category": "niconico＆VOCALOID™",
-    "version": "舞萌DX 2025",
-    "aliases": [
-      "劣等上等"
-    ],
-    "image_file": "f84641830aac8678.png",
-    "difficulty": {
-      "standard": {
-        "basic": null,
-        "advanced": null,
-        "expert": null,
-        "master": null,
-        "remaster": null
-      },
-      "dx": {
-        "basic": "4",
-        "advanced": "6",
-        "expert": "10",
-        "master": "13",
-        "remaster": null
-      }
-    },
-    "chart_tags": {
-      "master": [
-        "错位",
-        "星星谱"
-      ]
-    },
-    "tags": [
-      "Giga / 鏡音リン・レン / Vivid BAD SQUAD「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-      "VOCALOID™",
-      "niconico",
-      "niconico＆VOCALOID™",
-      "星星谱",
-      "舞萌DX 2025",
-      "错位"
-    ]
-  },
-  {
     "id": 11337,
     "std_id": null,
     "dx_id": 11337,
@@ -63357,13 +63314,13 @@
     ]
   },
   {
-    "id": 11736,
-    "std_id": null,
+    "id": 1736,
+    "std_id": 1736,
     "dx_id": 11736,
     "title": "プリズム△▽リズム",
     "artist": "Shoichiro Hirata feat.Sana",
     "category": "舞萌",
-    "version": "舞萌DX 2025",
+    "version": "舞萌DX 2026",
     "aliases": [
       "プリズム△▽リズム",
       "棱镜节奏",
@@ -63374,10 +63331,10 @@
     "image_file": "0357191a14ae5114.png",
     "difficulty": {
       "standard": {
-        "basic": null,
-        "advanced": null,
-        "expert": null,
-        "master": null,
+        "basic": "4",
+        "advanced": "6",
+        "expert": "9",
+        "master": "13",
         "remaster": null
       },
       "dx": {
@@ -63403,7 +63360,7 @@
       "定拍",
       "扫键",
       "舞萌",
-      "舞萌DX 2025",
+      "舞萌DX 2026",
       "跳拍",
       "错位"
     ]
@@ -63734,49 +63691,6 @@
       "niconico＆VOCALOID™",
       "とあ / MEIKO / 25時、ナイトコードで。「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
       "舞萌DX 2025"
-    ]
-  },
-  {
-    "id": 11218,
-    "std_id": null,
-    "dx_id": 11218,
-    "title": "自傷無色",
-    "artist": "ササノマリイ / 初音ミク / 25時、ナイトコードで。「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-    "category": "niconico＆VOCALOID™",
-    "version": "舞萌DX 2025",
-    "aliases": [
-      "自傷無色",
-      "自伤无色"
-    ],
-    "image_file": "49cc18d720e1c23d.png",
-    "difficulty": {
-      "standard": {
-        "basic": null,
-        "advanced": null,
-        "expert": null,
-        "master": null,
-        "remaster": null
-      },
-      "dx": {
-        "basic": "2",
-        "advanced": "5",
-        "expert": "9",
-        "master": "12+",
-        "remaster": null
-      }
-    },
-    "chart_tags": {
-      "master": [
-        "跳拍"
-      ]
-    },
-    "tags": [
-      "VOCALOID™",
-      "niconico",
-      "niconico＆VOCALOID™",
-      "ササノマリイ / 初音ミク / 25時、ナイトコードで。「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-      "舞萌DX 2025",
-      "跳拍"
     ]
   },
   {
@@ -65974,7 +65888,8 @@
       "ピポピポ -people people- feat. ななひら",
       "people",
       "peoplepeople",
-      "人人"
+      "人人",
+      "破琵琶"
     ],
     "image_file": "9de079083677da5b.png",
     "difficulty": {
@@ -68489,7 +68404,8 @@
     "category": "niconico＆VOCALOID™",
     "version": "舞萌DX 2026",
     "aliases": [
-      "三日月ステップ 2023"
+      "三日月ステップ 2023",
+      "三日月"
     ],
     "image_file": "624953ea26b3f5c3.png",
     "difficulty": {
@@ -68681,7 +68597,8 @@
       "åntinomiε",
       "太空熊2",
       "二律背反",
-      "太空熊二"
+      "太空熊二",
+      "二驴背饭"
     ],
     "image_file": "b232e4ac452ac306.png",
     "difficulty": {
@@ -68788,6 +68705,43 @@
     ]
   },
   {
+    "id": 11817,
+    "std_id": null,
+    "dx_id": 11817,
+    "title": "Amereistr",
+    "artist": "rN",
+    "category": "舞萌",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "Amereistr",
+      "amereistr",
+      "美国人"
+    ],
+    "image_file": "bd5acd48e3191743.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "5",
+        "advanced": "8",
+        "expert": "12",
+        "master": "13+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "rN",
+      "舞萌",
+      "舞萌DX 2026"
+    ]
+  },
+  {
     "id": 11816,
     "std_id": null,
     "dx_id": 11816,
@@ -68823,18 +68777,19 @@
     ]
   },
   {
-    "id": 11817,
+    "id": 12025,
     "std_id": null,
-    "dx_id": 11817,
-    "title": "Amereistr",
-    "artist": "rN",
+    "dx_id": 12025,
+    "title": "魔法仕掛けのファンタジア",
+    "artist": "igel",
     "category": "舞萌",
     "version": "舞萌DX 2026",
     "aliases": [
-      "Amereistr",
-      "amereistr"
+      "魔法仕掛けのファンタジア",
+      "干脆面",
+      "魔法士"
     ],
-    "image_file": "bd5acd48e3191743.png",
+    "image_file": "46b18f69a1d0d331.png",
     "difficulty": {
       "standard": {
         "basic": null,
@@ -68847,13 +68802,13 @@
         "basic": "5",
         "advanced": "8",
         "expert": "12",
-        "master": "13+",
+        "master": "14+",
         "remaster": null
       }
     },
     "chart_tags": {},
     "tags": [
-      "rN",
+      "igel",
       "舞萌",
       "舞萌DX 2026"
     ]
@@ -68891,6 +68846,1185 @@
       "tilt-six feat.バル",
       "中二节奏",
       "舞萌DX 2026",
+      "音击",
+      "音击/中二节奏"
+    ]
+  },
+  {
+    "id": 11864,
+    "std_id": null,
+    "dx_id": 11864,
+    "title": "少女レイ",
+    "artist": "みきとP",
+    "category": "niconico＆VOCALOID™",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "少女レイ"
+    ],
+    "image_file": "eda5cd3954117b53.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "2",
+        "advanced": "6",
+        "expert": "9+",
+        "master": "12+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "VOCALOID™",
+      "niconico",
+      "niconico＆VOCALOID™",
+      "みきとP",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11865,
+    "std_id": null,
+    "dx_id": 11865,
+    "title": "少女A",
+    "artist": "椎名もた",
+    "category": "niconico＆VOCALOID™",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "少女A",
+      "少女a"
+    ],
+    "image_file": "4ef4e7537385b42b.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "2",
+        "advanced": "6",
+        "expert": "9+",
+        "master": "13",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "VOCALOID™",
+      "niconico",
+      "niconico＆VOCALOID™",
+      "椎名もた",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11866,
+    "std_id": null,
+    "dx_id": 11866,
+    "title": "帝国少女",
+    "artist": "R Sound Design",
+    "category": "niconico＆VOCALOID™",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "帝国少女"
+    ],
+    "image_file": "edede17463c2cb20.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "2",
+        "advanced": "6",
+        "expert": "9",
+        "master": "13",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "R Sound Design",
+      "VOCALOID™",
+      "niconico",
+      "niconico＆VOCALOID™",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11857,
+    "std_id": null,
+    "dx_id": 11857,
+    "title": "空回りライブラリ",
+    "artist": "雪乃イト",
+    "category": "niconico＆VOCALOID™",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "空回りライブラリ"
+    ],
+    "image_file": "143a62b2d78eca40.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "3",
+        "advanced": "6",
+        "expert": "9+",
+        "master": "12+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "VOCALOID™",
+      "niconico",
+      "niconico＆VOCALOID™",
+      "舞萌DX 2026",
+      "雪乃イト"
+    ]
+  },
+  {
+    "id": 11874,
+    "std_id": null,
+    "dx_id": 11874,
+    "title": "NO ONE YES MAN",
+    "artist": "MYUKKE.",
+    "category": "其他游戏",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "NO ONE YES MAN",
+      "no one yes man"
+    ],
+    "image_file": "2292348c921213b0.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "3",
+        "advanced": "7+",
+        "expert": "12",
+        "master": "13+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "MYUKKE.",
+      "其他游戏",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11875,
+    "std_id": null,
+    "dx_id": 11875,
+    "title": "Leave All Behind",
+    "artist": "rider",
+    "category": "其他游戏",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "Leave All Behind",
+      "leave all behind"
+    ],
+    "image_file": "07c863cf04ef6f93.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "3",
+        "advanced": "6",
+        "expert": "11",
+        "master": "13+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "rider",
+      "其他游戏",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11856,
+    "std_id": null,
+    "dx_id": 11856,
+    "title": "MIRA",
+    "artist": "Kanaria",
+    "category": "niconico＆VOCALOID™",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "MIRA",
+      "mira"
+    ],
+    "image_file": "35ca863f15d7624f.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "2",
+        "advanced": "6",
+        "expert": "9",
+        "master": "12+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "Kanaria",
+      "VOCALOID™",
+      "niconico",
+      "niconico＆VOCALOID™",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11859,
+    "std_id": null,
+    "dx_id": 11859,
+    "title": "ありきたりな恋の歌",
+    "artist": "GYARI",
+    "category": "niconico＆VOCALOID™",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "ありきたりな恋の歌"
+    ],
+    "image_file": "d089a333ff0c746d.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "4",
+        "advanced": "7",
+        "expert": "10",
+        "master": "13+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "GYARI",
+      "VOCALOID™",
+      "niconico",
+      "niconico＆VOCALOID™",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11826,
+    "std_id": null,
+    "dx_id": 11826,
+    "title": "Lover's Trick",
+    "artist": "litmus*",
+    "category": "音击/中二节奏",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "Lover's Trick",
+      "lover's trick"
+    ],
+    "image_file": "a1e1854c51cf78ac.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "3",
+        "advanced": "7",
+        "expert": "10+",
+        "master": "13+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "litmus*",
+      "中二节奏",
+      "舞萌DX 2026",
+      "音击",
+      "音击/中二节奏"
+    ]
+  },
+  {
+    "id": 11858,
+    "std_id": null,
+    "dx_id": 11858,
+    "title": "お呪い",
+    "artist": "なきそ",
+    "category": "niconico＆VOCALOID™",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "お呪い"
+    ],
+    "image_file": "25f700cd2c5eb52b.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "2",
+        "advanced": "6",
+        "expert": "10",
+        "master": "13",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "VOCALOID™",
+      "niconico",
+      "niconico＆VOCALOID™",
+      "なきそ",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11877,
+    "std_id": null,
+    "dx_id": 11877,
+    "title": "Luminescence",
+    "artist": "米虾Fomiki & 初云CLoudie",
+    "category": "其他游戏",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "Luminescence",
+      "luminescence"
+    ],
+    "image_file": "9c6ba4b62558b06a.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "4",
+        "advanced": "7+",
+        "expert": "11",
+        "master": "13+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "其他游戏",
+      "米虾Fomiki & 初云CLoudie",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11876,
+    "std_id": null,
+    "dx_id": 11876,
+    "title": "Retribution ～ Cycle of Redemption ～",
+    "artist": "Ardolf vs. Daily天利 (原曲： nm-y & Kry.exe)",
+    "category": "其他游戏",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "Retribution ～ Cycle of Redemption ～",
+      "retribution ～ cycle of redemption ～"
+    ],
+    "image_file": "bed54ad3ef5fea33.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "6",
+        "advanced": "8",
+        "expert": "13",
+        "master": "14",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "Ardolf vs. Daily天利 (原曲： nm-y & Kry.exe)",
+      "其他游戏",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11810,
+    "std_id": null,
+    "dx_id": 11810,
+    "title": "ATLAS RUSH",
+    "artist": "kanone",
+    "category": "舞萌",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "ATLAS RUSH",
+      "atlas rush",
+      "rice",
+      "🍚",
+      "米饭",
+      "饭是起源"
+    ],
+    "image_file": "499800c520a31d54.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "5",
+        "advanced": "7+",
+        "expert": "12+",
+        "master": "14+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "kanone",
+      "舞萌",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11818,
+    "std_id": null,
+    "dx_id": 11818,
+    "title": "World's end BLACKBOX",
+    "artist": "打打だいず",
+    "category": "舞萌",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "World's end BLACKBOX",
+      "world's end blackbox",
+      "黑盒",
+      "世终黑盒"
+    ],
+    "image_file": "4f8dd5d9c721b249.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "7+",
+        "advanced": "10",
+        "expert": "13",
+        "master": "14+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "打打だいず",
+      "舞萌",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 1819,
+    "std_id": 1819,
+    "dx_id": null,
+    "title": "AFTER PANDORA",
+    "artist": "削除",
+    "category": "舞萌",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "AFTER PANDORA",
+      "after pandora",
+      "后潘"
+    ],
+    "image_file": "337975e1e775a059.png",
+    "difficulty": {
+      "standard": {
+        "basic": "3",
+        "advanced": "7+",
+        "expert": "12",
+        "master": "14",
+        "remaster": null
+      },
+      "dx": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "削除",
+      "舞萌",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11820,
+    "std_id": null,
+    "dx_id": 11820,
+    "title": "Xaleid◆scopiX",
+    "artist": "xi",
+    "category": "舞萌",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "Xaleid◆scopiX",
+      "xaleid◆scopix",
+      "xx"
+    ],
+    "image_file": "7bf12d9c7382a32c.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "7+",
+        "advanced": "11",
+        "expert": "13+",
+        "master": "14+",
+        "remaster": "15"
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "xi",
+      "舞萌",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11821,
+    "std_id": null,
+    "dx_id": 11821,
+    "title": "Ref:rain (for 7th Heaven)",
+    "artist": "カモメサノエレクトリックオーケストラ include Limonène",
+    "category": "舞萌",
+    "version": "舞萌DX 2026",
+    "aliases": [
+      "Ref:rain (for 7th Heaven)",
+      "ref:rain (for 7th heaven)"
+    ],
+    "image_file": "3012b0903feb6e15.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "4",
+        "advanced": "8",
+        "expert": "12",
+        "master": "14",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "カモメサノエレクトリックオーケストラ include Limonène",
+      "舞萌",
+      "舞萌DX 2026"
+    ]
+  },
+  {
+    "id": 11911,
+    "std_id": null,
+    "dx_id": 11911,
+    "title": "Overdose",
+    "artist": "なとり",
+    "category": "流行&动漫",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "Overdose",
+      "overdose"
+    ],
+    "image_file": "490b7b799906ed51.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "1",
+        "advanced": "6",
+        "expert": "9+",
+        "master": "13",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "なとり",
+      "动漫",
+      "流行",
+      "流行&动漫",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11912,
+    "std_id": null,
+    "dx_id": 11912,
+    "title": "Bring it on",
+    "artist": "ROF-MAO",
+    "category": "流行&动漫",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "Bring it on",
+      "bring it on"
+    ],
+    "image_file": "363781207ec5dea8.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "3",
+        "advanced": "6",
+        "expert": "10",
+        "master": "13",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "ROF-MAO",
+      "动漫",
+      "流行",
+      "流行&动漫",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11908,
+    "std_id": null,
+    "dx_id": 11908,
+    "title": "死ぬな！",
+    "artist": "こっちのけんと",
+    "category": "流行&动漫",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "死ぬな！"
+    ],
+    "image_file": "e2789c6199c34f12.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "3",
+        "advanced": "7",
+        "expert": "9+",
+        "master": "13",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "こっちのけんと",
+      "动漫",
+      "流行",
+      "流行&动漫",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11909,
+    "std_id": null,
+    "dx_id": 11909,
+    "title": "どんぐりGAME",
+    "artist": "こっちのけんと",
+    "category": "流行&动漫",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "どんぐりGAME",
+      "どんぐりgame"
+    ],
+    "image_file": "397c8b650c3db2a1.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "2",
+        "advanced": "6",
+        "expert": "10",
+        "master": "13+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "こっちのけんと",
+      "动漫",
+      "流行",
+      "流行&动漫",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11951,
+    "std_id": null,
+    "dx_id": 11951,
+    "title": "サイエンス",
+    "artist": "MIMI",
+    "category": "niconico＆VOCALOID™",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "サイエンス"
+    ],
+    "image_file": "6ceb98c44af7be68.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "4",
+        "advanced": "7+",
+        "expert": "10",
+        "master": "13",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "MIMI",
+      "VOCALOID™",
+      "niconico",
+      "niconico＆VOCALOID™",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11916,
+    "std_id": null,
+    "dx_id": 11916,
+    "title": "有頂天ドリーマーズ",
+    "artist": "森羅万象",
+    "category": "东方Project",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "有頂天ドリーマーズ"
+    ],
+    "image_file": "0448563f0cb284ef.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "4",
+        "advanced": "7",
+        "expert": "10+",
+        "master": "13",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "东方Project",
+      "森羅万象",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11906,
+    "std_id": null,
+    "dx_id": 11906,
+    "title": "Unwelcome School",
+    "artist": "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
+    "category": "其他游戏",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "Unwelcome School",
+      "unwelcome school"
+    ],
+    "image_file": "ba639bf8d279f397.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "4",
+        "advanced": "7",
+        "expert": "10+",
+        "master": "12",
+        "remaster": "14"
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
+      "其他游戏",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11907,
+    "std_id": null,
+    "dx_id": 11907,
+    "title": "彩りキャンバス",
+    "artist": "SUGAR RUSH「ブルーアーカイブ -Blue Archive-」",
+    "category": "其他游戏",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "彩りキャンバス"
+    ],
+    "image_file": "b13a68ee8c85a999.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "3",
+        "advanced": "6",
+        "expert": "10",
+        "master": "13",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "SUGAR RUSH「ブルーアーカイブ -Blue Archive-」",
+      "其他游戏",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11917,
+    "std_id": null,
+    "dx_id": 11917,
+    "title": "Eureka",
+    "artist": "sasakure.UK × ArmyTom (w/z Bitplane)",
+    "category": "其他游戏",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "Eureka",
+      "eureka"
+    ],
+    "image_file": "86c38e2cb81ac90a.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "3",
+        "advanced": "7+",
+        "expert": "11+",
+        "master": "14",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "sasakure.UK × ArmyTom (w/z Bitplane)",
+      "其他游戏",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11918,
+    "std_id": null,
+    "dx_id": 11918,
+    "title": "ニルヴの心臓",
+    "artist": "TJ.hangneil + Atomic Sphere feat.Annabel",
+    "category": "其他游戏",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "ニルヴの心臓"
+    ],
+    "image_file": "55313d58f6159663.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "6",
+        "advanced": "8",
+        "expert": "12+",
+        "master": "14",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "TJ.hangneil + Atomic Sphere feat.Annabel",
+      "其他游戏",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11880,
+    "std_id": null,
+    "dx_id": 11880,
+    "title": "CiRCLE CAMPAiGN",
+    "artist": "サツキ feat.天音かなた",
+    "category": "舞萌",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "CiRCLE CAMPAiGN",
+      "circle campaign"
+    ],
+    "image_file": "ec439357b2e17145.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "4",
+        "advanced": "7+",
+        "expert": "11",
+        "master": "13+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "サツキ feat.天音かなた",
+      "舞萌",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11882,
+    "std_id": null,
+    "dx_id": 11882,
+    "title": "殿ッ！？ご乱心！？",
+    "artist": "Shu feat. 天羽しろっぷ",
+    "category": "舞萌",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "殿ッ！？ご乱心！？",
+      "乱心"
+    ],
+    "image_file": "8b1d4ada02babe00.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "6",
+        "advanced": "8",
+        "expert": "12+",
+        "master": "14",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "Shu feat. 天羽しろっぷ",
+      "舞萌",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11881,
+    "std_id": null,
+    "dx_id": 11881,
+    "title": "Magical Paradox",
+    "artist": "Mr.Asyu",
+    "category": "舞萌",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "Magical Paradox",
+      "magical paradox"
+    ],
+    "image_file": "0ede230a97b6cb70.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "5",
+        "advanced": "8",
+        "expert": "11+",
+        "master": "13+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "Mr.Asyu",
+      "舞萌",
+      "舞萌DX 2027"
+    ]
+  },
+  {
+    "id": 11900,
+    "std_id": null,
+    "dx_id": 11900,
+    "title": "Dazzle hop",
+    "artist": "Sampling Masters MEGA",
+    "category": "音击/中二节奏",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "Dazzle hop",
+      "dazzle hop"
+    ],
+    "image_file": "7e0a656d5b1753ac.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "6",
+        "advanced": "9",
+        "expert": "12+",
+        "master": "14",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "Sampling Masters MEGA",
+      "中二节奏",
+      "舞萌DX 2027",
+      "音击",
+      "音击/中二节奏"
+    ]
+  },
+  {
+    "id": 11899,
+    "std_id": null,
+    "dx_id": 11899,
+    "title": "イーヴィルガール",
+    "artist": "Fushi feat.吉乃",
+    "category": "音击/中二节奏",
+    "version": "舞萌DX 2027",
+    "aliases": [
+      "イーヴィルガール"
+    ],
+    "image_file": "c74cbc076d38f358.png",
+    "difficulty": {
+      "standard": {
+        "basic": null,
+        "advanced": null,
+        "expert": null,
+        "master": null,
+        "remaster": null
+      },
+      "dx": {
+        "basic": "4",
+        "advanced": "7+",
+        "expert": "11",
+        "master": "13+",
+        "remaster": null
+      }
+    },
+    "chart_tags": {},
+    "tags": [
+      "Fushi feat.吉乃",
+      "中二节奏",
+      "舞萌DX 2027",
       "音击",
       "音击/中二节奏"
     ]
