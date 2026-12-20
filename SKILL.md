@@ -5,7 +5,7 @@ description: 舞萌DX歌曲知识库查询和分析。使用当用户询问舞�
 
 # 舞萌DX歌曲知识库
 
-当前知识库为国服 CN1.56-E：1293 条歌曲记录、1292 个唯一标题、5516 张常规谱面。优先使用 `songs.json` 和 `level_index.json`，同名曲按艺术家区分。
+当前国服快照的版本与记录数见 `README.md` 和 `knowledge_base/INDEX.md`。查询时以 `songs.json` 和 `level_index.json` 为准，同名曲按艺术家区分。
 
 查询和分析舞萌 DX 歌曲数据，也可通过水鱼查分器查询公开 B50。
 

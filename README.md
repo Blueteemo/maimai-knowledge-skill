@@ -45,7 +45,7 @@ python scripts/maimai_utils.py --help
 
 本快照 5658 张谱面均有 ID；水鱼提供 5579 张的谱面详情，备用源补齐 79 张。精确定数需与国服显示等级一致，且符合当前分档：常规谱 7～14 级从 .6 起带 +，1～6 不带 +，15 单独一档。发布快照的 3566 张有定数（水鱼 3497、备用 69），其余 2092 张双方显示等级不一致，保留为 `null`，不把旧定数或其他版本等级填进去。详见 [CN1.60 更新核对](knowledge_base/UPDATE-CN1.60.md)。
 
-保留原有 926 首含标签歌曲。旧 Markdown 标签未区分 SD/DX，因此 `songs.json.chart_tags` 为歌曲层的历史参考；谱面查询应优先使用 `level_index.json.chart_tags`。新曲不凭空生成配置标签，历史标签不保证仍适合新谱面。
+保留仍在现役曲库中的历史标签。旧 Markdown 标签未区分 SD/DX，因此 `songs.json.chart_tags` 为歌曲层的历史参考；谱面查询应优先使用 `level_index.json.chart_tags`。新曲不凭空生成配置标签，历史标签不保证仍适合新谱面。
 
 ## 更新与校验
 
